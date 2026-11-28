@@ -69,10 +69,14 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
 **Before you fly:**
 - **💳 Suica, one each.** It pays for trains, metros, buses, lockers and konbini all trip. The Fuji Excursion and Narita Express seats cover the seat only, so each person's Suica pays the fare at the gate (~¥2,400 each way to Fuji, ~¥1,400 to Narita). Keep at least ¥1,500 on it for the last day.
-  - **iPhone:** Wallet → **+** → Transit Card → **Suica**, then top up with Apple Pay (most foreign cards work). Start with ~¥5,000.
-  - **Android** (bought outside Japan): can't add Suica. Buy a **Welcome Suica** card at Narita on Dec 5 (JR ticket machines or the JR East Travel Service Center).
-  - Tap in **and** out on every ride. Top up at any station machine (cash) or in Wallet.
-  - **Shinkansen (SmartEX) tickets already include the fare**, so no Suica needed there: board with the **QR tickets** from SmartEX → My Trips → Details (one per person; share them, and print a copy as backup).
+  - **Everyone has an iPhone:** Wallet → **+** → Transit Card → **Suica**, then top up with Apple Pay (most foreign cards work; if yours is declined, top up with cash at any station machine). Turn on **Express Mode** so you tap without unlocking.
+  - **How much:** fares come to ~¥15,000–17,000 each for the whole trip. Load ~¥5,000 to start, top up to ~¥8,000 the night before Fuji (Dec 6), and keep ¥1,500+ for Dec 15. Don't overload: a leftover Wallet balance is hard to refund once you leave Japan.
+  - Tap in **and** out on every ride, each person with their own phone (one Suica can't pay for two).
+  - **Don't use Suica for:**
+    - **Shinkansen (Dec 9, 13, 15):** scan your **SmartEX QR ticket** (SmartEX → My Trips → Details; one per person, print a backup). It includes the fare. At transfer gates inside a station (e.g. Tokyo Station on Dec 9 and 15), scan the QR **and** tap Suica together: Suica pays the local train on the other side.
+    - **Hakone, Dec 13–14:** use the **Hakone Free Pass** on the Tozan train, buses, pirate ship and ropeway. Suica doesn't work on the pirate ship or ropeway.
+    - **Skyliner, Dec 5:** the reserved seat needs a Skyliner ticket (e-ticket exchanged at Narita, or bought at the counter). Suica alone only gets you the slower Access Express.
+    - **Taxis:** card or cash (many take Suica too, but don't count on it).
 - Email Yunohana (`yunohana@princehotels.co.jp`): free car to the Ashi-no-yu bus stop or a **taxi at 07:45 on Dec 15** to Odawara Station, and dinner on Dec 14.
 
 ---

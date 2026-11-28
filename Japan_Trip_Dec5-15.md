@@ -85,20 +85,42 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
 Every train ride on the trip. The days below refer to these IDs. "~" times are approximate (frequent trains, pick any near that time).
 
-| ID | Date | Train | From → To | Dep → Arr | Ticket | Seats |
-|----|------|-------|-----------|-----------|--------|-------|
-| **T1** | Sat Dec 5 | Skyliner | Narita Airport T2·3 → Keisei Ueno | ~15:00 → ~15:45 | Skyliner e-ticket (book ahead) | Reserved; luggage space on board |
-| **T2** | Mon Dec 7 | **Fuji Excursion 11** | Shinjuku → Shimoyoshida | **09:30 → 11:14** | ✅ Booked (e-ticket + Suica) | 4 together, Fuji side (D/C) |
-| **T3** | Mon Dec 7 | **Fuji Excursion 48** | Kawaguchiko → Shinjuku | **17:41 → 19:48** | ✅ Booked (e-ticket + Suica) | 4 together |
-| **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row, both sides of the aisle |
-| **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | IC card, no booking | — |
-| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | IC card, no booking | — |
-| **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row |
-| **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto → Chokoku-no-mori | ~10:50 → ~12:00 (with the luggage drop at Hakone-Yumoto) | Hakone Free Pass | — |
-| **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row |
-| **T10** | Tue Dec 15 | **Narita Express 15** | Tokyo → Narita Airport T2·3 | **10:03 → 10:54** | ✅ Booked (e-ticket + Suica) | 4 together, next to the luggage racks |
+| ID | Date | Train | From → To | Dep → Arr | Ticket | Seats | Suica pays (each) |
+|----|------|-------|-----------|-----------|--------|-------|------|
+| **T1** | Sat Dec 5 | Skyliner | Narita Airport T2·3 → Keisei Ueno | ~15:00 → ~15:45 | Skyliner e-ticket (book ahead) | Reserved; luggage space on board | ~¥160 (Ueno → Akihabara); the Skyliner ticket covers the rest. Skip the Skyliner and the Access Express is ~¥1,300 on Suica |
+| **T2** | Mon Dec 7 | **Fuji Excursion 11** | Shinjuku → Shimoyoshida | **09:30 → 11:14** | ✅ Booked (e-ticket + Suica) | 4 together, Fuji side (D/C) | **~¥2,300** (tap in at Akihabara, out at Shimoyoshida) |
+| **T3** | Mon Dec 7 | **Fuji Excursion 48** | Kawaguchiko → Shinjuku | **17:41 → 19:48** | ✅ Booked (e-ticket + Suica) | 4 together | **~¥2,400** |
+| **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row, both sides of the aisle | ~¥160 (Akihabara → Tokyo, at the transfer gate); the QR covers the Shinkansen |
+| **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | IC card, no booking | — | ~¥760 |
+| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | IC card, no booking | — | ~¥680, + ~¥240 Midosuji to Yodoyabashi |
+| **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row | ~¥240 (Midosuji to Shin-Osaka); the QR covers the Shinkansen |
+| **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto → Chokoku-no-mori | ~10:50 → ~12:00 (with the luggage drop at Hakone-Yumoto) | Hakone Free Pass | — | ¥0: Hakone Free Pass |
+| **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row | ¥0: the QR covers it |
+| **T10** | Tue Dec 15 | **Narita Express 15** | Tokyo → Narita Airport T2·3 | **10:03 → 10:54** | ✅ Booked (e-ticket + Suica) | 4 together, next to the luggage racks | **~¥1,400** |
 
 Backups: **T9/T10** slip → Kodama 09:14 + N'EX 10:33.
+
+**Suica on these rides: ~¥8,000 each.** Fares are approximate. The booked Fuji Excursion and N'EX seats don't include the fare, so it comes off Suica when you tap out. Add the local metros and buses (~¥800–1,000 a day in Tokyo, less in Kyoto and Osaka) and Fuji's local train and Red Line bus (~¥1,000) and you get the ~¥15,000–17,000 trip total in the Suica note above.
+
+---
+
+## 🌤️ Expected weather
+
+Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan's weather agency expects early-to-mid December **warmer than normal** across Tokyo, Kyoto and Osaka, with more rain than usual on the Pacific side.
+
+| Day | Where | Expect |
+|-----|-------|--------|
+| Sat Dec 5 | Tokyo | Mostly dry, overcast later · ~17°C / 12°C |
+| Sun Dec 6 | Tokyo | Mixed, 25–60% chance of rain · ~15°C / 11°C. Harry Potter and teamLab are indoors; the karts are outdoors |
+| Mon Dec 7 | Fuji | **Wettest day so far, ~75% rain**. Kawaguchiko ~8°C by day, near 0°C after dark. Fuji may hide: check the forecast and Fuji webcams on Dec 3–4 |
+| Tue Dec 8 | DisneySea | Rain likely in the morning, clearing later · ~14°C / 10°C |
+| Wed Dec 9 | Kyoto | Showers possible · ~16°C / 11°C |
+| Thu Dec 10 | Kyoto | Cloudy, maybe afternoon rain · ~12–16°C / 6–10°C |
+| Fri Dec 11 | Nara → Osaka | Showers possible · ~12–15°C / 6–9°C |
+| Sat Dec 12 | Osaka | Mostly cloudy · ~12°C / 7°C |
+| Sun Dec 13 – Tue Dec 15 | Hakone | Beyond the forecast. Typical: ~8–10°C by day, around 0°C at night |
+
+**Pack:** layers and a compact umbrella for the cities (konbini sell them for ~¥500); a warm jacket, gloves and a hat for Fuji and Hakone; shoes that cope with wet pavement.
 
 ---
 

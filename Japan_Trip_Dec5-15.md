@@ -73,22 +73,30 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
 Every train ride on the trip. The days below refer to these IDs. "~" times are approximate (frequent trains, pick any near that time). No JR Pass: the long trains are booked one by one, which works out cheaper.
 
-| ID | Date | Train | From → To | Dep → Arr | Ticket | Seats | Suica pays (each) |
-|----|------|-------|-----------|-----------|--------|-------|------|
-| **T1** | Sat Dec 5 | Skyliner | Narita Airport T2·3 → Keisei Ueno | ~15:00 → ~15:45 | Skyliner e-ticket (book ahead) | Reserved; luggage space on board | ~¥160 (Ueno → Akihabara); the Skyliner ticket covers the rest. Skip the Skyliner and the Access Express is ~¥1,300 on Suica |
-| **T2** | Mon Dec 7 | **Fuji Excursion 11** | Shinjuku → Shimoyoshida | **09:30 → 11:14** | ✅ Booked (e-ticket + Suica) | 4 together, Fuji side (D/C) | **~¥2,300** (tap in at Akihabara, out at Shimoyoshida) |
-| **T3** | Mon Dec 7 | **Fuji Excursion 48** | Kawaguchiko → Shinjuku | **17:41 → 19:48** | ✅ Booked (e-ticket + Suica) | 4 together | **~¥2,400** |
-| **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row, both sides of the aisle | ~¥160 (Akihabara → Tokyo, at the transfer gate); the QR covers the Shinkansen |
-| **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | IC card, no booking | — | ~¥760 |
-| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | IC card, no booking | — | ~¥680, + ~¥240 Midosuji to Yodoyabashi |
-| **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row | ~¥240 (Midosuji to Shin-Osaka); the QR covers the Shinkansen |
-| **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto → Chokoku-no-mori | ~10:50 → ~12:00 (with the luggage drop at Hakone-Yumoto) | Hakone Free Pass | — | ¥0: Hakone Free Pass |
-| **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ Booked (SmartEX, QR ticket) | All 4 in one oversized-baggage last row | ¥0: the QR covers it |
-| **T10** | Tue Dec 15 | **Narita Express 15** | Tokyo → Narita Airport T2·3 | **10:03 → 10:54** | ✅ Booked (e-ticket + Suica) | 4 together, next to the luggage racks | **~¥1,400** |
+**How the tickets work: there are only four kinds.**
+- 🟦 **QR code** (T4, T7, T9: the Shinkansen bullet trains). **SmartEX** is just the website we booked them on, **not a card**. Each of us gets our own **QR code**: Vansh opens SmartEX → My Trips → Details and sends everyone theirs (screenshot it, and print a backup). At the Shinkansen gate, hold your QR code over the reader. The QR is the whole ticket, fare and seat, so **no Suica for the bullet train itself**.
+- 🟩 **Tap Suica, seat already reserved** (T2, T3, T10: the Fuji Excursion and the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
+- ⬜ **Tap Suica, no booking** (T5, T6, and every local train, subway and bus). Tap in, tap out.
+- 🟨 **A paper pass or ticket** (T8: the **Hakone Free Pass**, bought at Odawara on Dec 13; T1: the **Skyliner ticket**, not booked yet).
+
+**Switching between a local train and the Shinkansen inside a station** (Tokyo Station on Dec 9 and Dec 15): the transfer gate wants **both at once**. Hold the QR on the reader **and** tap Suica; Suica pays for the local train.
+
+| ID | Date | Train | From → To | Dep → Arr | Booked? | At the gate | Suica pays (each) | Seats |
+|----|------|-------|-----------|-----------|---------|-------------|-------------------|-------|
+| **T1** | Sat Dec 5 | Skyliner | Narita Airport T2·3 → Keisei Ueno | ~15:00 → ~15:45 | ❌ To book | 🟨 Skyliner ticket | ~¥160 for Ueno → Akihabara after. Skip the Skyliner and the slower Access Express is ~¥1,300 on Suica | Reserved; luggage space on board |
+| **T2** | Mon Dec 7 | **Fuji Excursion 11** | Shinjuku → Shimoyoshida | **09:30 → 11:14** | ✅ | 🟩 Tap Suica | **~¥2,300** (tap in at Akihabara, out at Shimoyoshida) | 4 together, Fuji side (D/C) |
+| **T3** | Mon Dec 7 | **Fuji Excursion 48** | Kawaguchiko → Shinjuku | **17:41 → 19:48** | ✅ | 🟩 Tap Suica | **~¥2,400** | 4 together |
+| **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together) | ~¥160, only for Akihabara → Tokyo | All 4 in one oversized-baggage last row, both sides of the aisle |
+| **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | No booking needed | ⬜ Tap Suica | ~¥760 | — |
+| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥240 subway to Yodoyabashi | — |
+| **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ | 🟦 QR code | ~¥240, only for the subway to Shin-Osaka | All 4 in one oversized-baggage last row |
+| **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto → Chokoku-no-mori | ~10:50 → ~12:00 (with the luggage drop at Hakone-Yumoto) | Buy the pass at Odawara | 🟨 Hakone Free Pass | ¥0 | — |
+| **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together, for the N'EX) | ¥0 | All 4 in one oversized-baggage last row |
+| **T10** | Tue Dec 15 | **Narita Express 15** | Tokyo → Narita Airport T2·3 | **10:03 → 10:54** | ✅ | 🟩 Tap Suica | **~¥1,400** | 4 together, next to the luggage racks |
 
 Backups: **T9/T10** slip → Kodama 09:14 + N'EX 10:33.
 
-**Suica on these rides: ~¥8,000 each.** Fares are approximate. The booked Fuji Excursion and N'EX seats don't include the fare, so it comes off Suica when you tap out. Add the local metros and buses (~¥800–1,000 a day in Tokyo, less in Kyoto and Osaka) and Fuji's local train and Red Line bus (~¥1,000) and you get the ~¥15,000–17,000 trip total in the Suica note above.
+**Suica on these rides: ~¥8,000 each** (fares approximate). Add the local metros and buses (~¥800–1,000 a day in Tokyo, less in Kyoto and Osaka) and Fuji's local train and Red Line bus (~¥1,000) and you get the ~¥15,000–17,000 trip total in the Suica note above.
 
 ---
 

@@ -100,10 +100,14 @@ Backups: **T9/T10** slip → Kodama 09:14 + N'EX 10:33.
 
 ## 📅 The Days
 
-Each day has a **🗺️ Day map** link: Google Maps with that day's stops in order. Google Maps can't plan transit across several stops at once, so it opens in driving view; tap any two stops and switch to 🚆 transit or 🚶 walking for that leg.
+Each day has two kinds of Google Maps link:
+- **🗺️ Day map:** all of that day's stops in order. Google Maps can't plan transit across several stops at once, so it opens in driving view.
+- **🚆 Day transit:** one link per leg, opening straight in transit directions (🚶 = walk it, 🚕 = the planned taxi). Tap **Leave now → Depart at** and set the time from the schedule to see the exact trains. For the booked trains (Fuji Excursion, Shinkansen, N'EX), pick the option with your booked train in it.
 
 ### Day 1 · Sat Dec 5 — Arrive Tokyo & ease in
 🗺️ **[Day 1 map](https://www.google.com/maps/dir/Narita+International+Airport+Terminal+2/Keisei-Ueno+Station/Akihabara+Washington+Hotel/Shibuya+PARCO/Shibuya+Scramble+Square/Nonbei+Yokocho+Shibuya/Akihabara+Washington+Hotel)** — every stop in order.
+
+🚆 **Day 1 transit:** [Narita T2 → hotel (Skyliner + JR)](https://www.google.com/maps/dir/?api=1&origin=Narita+International+Airport+Terminal+2&destination=Akihabara+Washington+Hotel&travelmode=transit) · [Hotel → Shibuya PARCO](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Shibuya+PARCO&travelmode=transit) · [🚶 PARCO → Shibuya Sky](https://www.google.com/maps/dir/?api=1&origin=Shibuya+PARCO&destination=Shibuya+Scramble+Square&travelmode=walking) · [🚶 Shibuya Sky → Nonbei Yokocho](https://www.google.com/maps/dir/?api=1&origin=Shibuya+Scramble+Square&destination=Nonbei+Yokocho+Shibuya&travelmode=walking) · [Shibuya → hotel](https://www.google.com/maps/dir/?api=1&origin=Nonbei+Yokocho+Shibuya&destination=Akihabara+Washington+Hotel&travelmode=transit)
 
 - **~12:00-13:00** Vansh lands from Canada, waits at Narita arrivals.
 - **~14:05** Rohan/Abhinav/Saksham land from Hong Kong stopover, meet at airport.
@@ -116,6 +120,8 @@ Each day has a **🗺️ Day map** link: Google Maps with that day's stops in or
 
 ### Day 2 · Sun Dec 6 — Asakusa, 🐱 Pokémon Café, ⚡ Harry Potter, karts & teamLab at night
 🗺️ **[Day 2 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Kaminarimon+Asakusa/Senso-ji/Pokemon+Cafe+Tokyo+Nihonbashi/Toshimaen+Station/Warner+Bros.+Studio+Tour+Tokyo+-+The+Making+of+Harry+Potter/City+Circuit+Tokyo+Bay/DiverCity+Tokyo+Plaza/teamLab+Planets+TOKYO/Akihabara+Washington+Hotel)** — every stop in order.
+
+🚆 **Day 2 transit:** [Hotel → Asakusa](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Kaminarimon+Asakusa&travelmode=transit) · [Asakusa → Pokémon Café](https://www.google.com/maps/dir/?api=1&origin=Senso-ji&destination=Pokemon+Cafe+Tokyo+Nihonbashi&travelmode=transit) · [Café → Harry Potter](https://www.google.com/maps/dir/?api=1&origin=Pokemon+Cafe+Tokyo+Nihonbashi&destination=Warner+Bros.+Studio+Tour+Tokyo+-+The+Making+of+Harry+Potter&travelmode=transit) · [Harry Potter → karts](https://www.google.com/maps/dir/?api=1&origin=Warner+Bros.+Studio+Tour+Tokyo+-+The+Making+of+Harry+Potter&destination=City+Circuit+Tokyo+Bay&travelmode=transit) · [🚶 Karts → Gundam](https://www.google.com/maps/dir/?api=1&origin=City+Circuit+Tokyo+Bay&destination=DiverCity+Tokyo+Plaza&travelmode=walking) · [DiverCity → teamLab](https://www.google.com/maps/dir/?api=1&origin=DiverCity+Tokyo+Plaza&destination=teamLab+Planets+TOKYO&travelmode=transit) · [teamLab → hotel](https://www.google.com/maps/dir/?api=1&origin=teamLab+Planets+TOKYO&destination=Akihabara+Washington+Hotel&travelmode=transit)
 
 A long one: Harry Potter moved here from Tuesday to free that day for DisneySea. Pokémon Center Mega is out (Pokémon Center DX next to the café, Pokémon Center Shibuya on Dec 5 and Pokémon Center Osaka DX cover it). On Sundays, Harry Potter, the karts and teamLab all stay open late.
 - **08:30** **Asakusa** while it's quiet: Senso-ji, then Nakamise street as the shops open. Breakfast: **the viral sandwiches** (a fruit sando + a konbini tamago sando). Tsukuba Express from Akihabara, 5 min.
@@ -131,6 +137,8 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 
 ### Day 3 · Mon Dec 7 — 🗻 Mt. Fuji Day Trip (Kawaguchiko + Chureito Pagoda)
 🗺️ **[Day 3 map](https://www.google.com/maps/dir/Shinjuku+Station/Shimoyoshida+Station+Fujiyoshida/Chureito+Pagoda/Kawaguchiko+Station/Kawaguchiko+Sightseeing+Boat/Oishi+Park/Kawaguchiko+Station/Omoide+Yokocho/Shinjuku+Golden+Gai/Akihabara+Washington+Hotel)** — every stop in order.
+
+🚆 **Day 3 transit:** [Hotel → Shinjuku](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Shinjuku+Station&travelmode=transit) · [Shinjuku → Shimoyoshida (Fuji Excursion 11)](https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Station&destination=Shimoyoshida+Station+Fujiyoshida&travelmode=transit) · [🚶 Station → Chureito Pagoda](https://www.google.com/maps/dir/?api=1&origin=Shimoyoshida+Station+Fujiyoshida&destination=Chureito+Pagoda&travelmode=walking) · [Shimoyoshida → Kawaguchiko](https://www.google.com/maps/dir/?api=1&origin=Shimoyoshida+Station+Fujiyoshida&destination=Kawaguchiko+Station&travelmode=transit) · [Kawaguchiko → boat pier](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko+Station&destination=Kawaguchiko+Sightseeing+Boat&travelmode=transit) · [Pier → Oishi Park](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko+Sightseeing+Boat&destination=Oishi+Park&travelmode=transit) · [Oishi Park → Kawaguchiko](https://www.google.com/maps/dir/?api=1&origin=Oishi+Park&destination=Kawaguchiko+Station&travelmode=transit) · [Kawaguchiko → Shinjuku (Fuji Excursion 48)](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko+Station&destination=Shinjuku+Station&travelmode=transit) · [Golden Gai → hotel](https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Golden+Gai&destination=Akihabara+Washington+Hotel&travelmode=transit)
 
 - **08:30** Leave the hotel for Shinjuku (JR Chuo Rapid from Kanda/Ochanomizu or the Sobu Line, ~20 min). Everyone taps their own Suica at the JR gates.
 - **09:30** 🚆 **T2** Fuji Excursion 11 from Shinjuku, straight through to Shimoyoshida. Board **cars 1–3 only** (the rest of the train may split off at Otsuki). Watch the **left** windows from Mitsutoge onward.
@@ -148,12 +156,16 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 ### Day 4 · Tue Dec 8 — 🎄 DisneySea, opening to close
 🗺️ **[Day 4 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Maihama+Station/Tokyo+DisneySea/Ichiran+Akihabara/Akihabara+Washington+Hotel)** — every stop in order.
 
+🚆 **Day 4 transit:** [Hotel → DisneySea](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+DisneySea&travelmode=transit) · [DisneySea → hotel](https://www.google.com/maps/dir/?api=1&origin=Tokyo+DisneySea&destination=Akihabara+Washington+Hotel&travelmode=transit)
+
 - **08:15** Leave Akihabara for **Maihama** (~35 min: JR to Tokyo, then the Keiyo Line; its platform is a long walk inside Tokyo Station), then the Disney Resort Line to DisneySea.
 - **09:00–21:00** **Tokyo DisneySea** (✅ booked, 4 × 1-Day Passport), full day in Christmas season. A weekday, so quieter than the weekend. Install the **Tokyo Disney Resort app** before the trip: on the day it sells Premier Access and hands out free Standby Passes, which Fantasy Springs usually needs. Stay for the evening show.
 - **~21:45** Back to Akihabara (~40 min). Late **Ichiran** in Akihabara if you're hungry, then pack: tomorrow is the 10:00 Nozomi.
 
 ### Day 5 · Wed Dec 9 — Tokyo → Kyoto
 🗺️ **[Day 5 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Tokyo+Station/Kyoto+Station/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo/Fushimi+Inari+Taisha/Pontocho+Alley/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo)** — every stop in order.
+
+🚆 **Day 5 transit:** [Hotel → Tokyo Station](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Kyoto (Nozomi 251)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Kyoto+Station&travelmode=transit) · [🚕 Kyoto Station → Amanek](https://www.google.com/maps/dir/?api=1&origin=Kyoto+Station&destination=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&travelmode=driving) · [Amanek → Fushimi Inari](https://www.google.com/maps/dir/?api=1&origin=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&destination=Fushimi+Inari+Taisha&travelmode=transit) · [Fushimi Inari → Pontocho](https://www.google.com/maps/dir/?api=1&origin=Fushimi+Inari+Taisha&destination=Pontocho+Alley&travelmode=transit) · [🚶 Pontocho → Amanek](https://www.google.com/maps/dir/?api=1&origin=Pontocho+Alley&destination=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&travelmode=walking)
 
 - Sleep in, doze on the train: this is recovery after DisneySea.
 - **09:15** Check out; JR Yamanote Line from Akihabara to Tokyo Station (4 min). Be at the Tokaido Shinkansen gates by **09:40**.
@@ -164,11 +176,15 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 ### Day 6 · Thu Dec 10 — Kyoto
 🗺️ **[Day 6 map](https://www.google.com/maps/dir/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo/Arashiyama+Bamboo+Grove/Iwatayama+Monkey+Park/Nishiki+Market/Gekkeikan+Okura+Sake+Museum/Hanamikoji+Street+Gion/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo)** — every stop in order.
 
+🚆 **Day 6 transit:** [Amanek → Arashiyama](https://www.google.com/maps/dir/?api=1&origin=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&destination=Arashiyama+Bamboo+Grove&travelmode=transit) · [Arashiyama → Nishiki Market](https://www.google.com/maps/dir/?api=1&origin=Arashiyama+Bamboo+Grove&destination=Nishiki+Market&travelmode=transit) · [Nishiki → Fushimi sake](https://www.google.com/maps/dir/?api=1&origin=Nishiki+Market&destination=Gekkeikan+Okura+Sake+Museum&travelmode=transit) · [Fushimi → Gion](https://www.google.com/maps/dir/?api=1&origin=Gekkeikan+Okura+Sake+Museum&destination=Hanamikoji+Street+Gion&travelmode=transit) · [Gion → Amanek](https://www.google.com/maps/dir/?api=1&origin=Hanamikoji+Street+Gion&destination=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&travelmode=transit)
+
 - **08:00** Arashiyama bamboo (early) + optional monkey park.
 - **11:30** Nishiki Market (lunch). **14:30** sake in Fushimi. **16:30** Gion at dusk.
 
 ### Day 7 · Fri Dec 11 — Nara → Osaka
 🗺️ **[Day 7 map](https://www.google.com/maps/dir/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo/Kintetsu+Kyoto+Station/Kintetsu-Nara+Station/Nara+Park/Todai-ji/Kasuga+Taisha/Osaka+Namba+Station/Prince+Smart+Inn+Osaka+Yodoyabashi/Dotonbori)** — every stop in order.
+
+🚆 **Day 7 transit:** [🚕 Amanek → Kintetsu Kyoto](https://www.google.com/maps/dir/?api=1&origin=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&destination=Kintetsu+Kyoto+Station&travelmode=driving) · [Kyoto → Nara (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu+Kyoto+Station&destination=Kintetsu-Nara+Station&travelmode=transit) · [🚶 Station → Todai-ji](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Todai-ji&travelmode=walking) · [🚶 Todai-ji → Kasuga Taisha](https://www.google.com/maps/dir/?api=1&origin=Todai-ji&destination=Kasuga+Taisha&travelmode=walking) · [🚶 Kasuga → Nara station](https://www.google.com/maps/dir/?api=1&origin=Kasuga+Taisha&destination=Kintetsu-Nara+Station&travelmode=walking) · [Nara → Osaka-Namba (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Osaka+Namba+Station&travelmode=transit) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Osaka+Namba+Station&destination=Prince+Smart+Inn+Osaka+Yodoyabashi&travelmode=transit) · [Hotel → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Prince+Smart+Inn+Osaka+Yodoyabashi&destination=Dotonbori&travelmode=transit)
 
 - **Luggage:** bring it along. Coin lockers at Kintetsu-Nara station if you want to walk the park hands-free (large ones fill up early).
 - **~08:15** Check out of Amanek; taxi to Kyoto Station (~10–15 min).
@@ -180,6 +196,8 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 ### Day 8 · Sat Dec 12 — Osaka (the big night)
 🗺️ **[Day 8 map](https://www.google.com/maps/dir/Prince+Smart+Inn+Osaka+Yodoyabashi/Kuromon+Market/Osaka+Castle/Shinsekai+Osaka/Pokemon+Center+Osaka+DX/Dotonbori/Misono+Building+Namba/Prince+Smart+Inn+Osaka+Yodoyabashi)** — every stop in order.
 
+🚆 **Day 8 transit:** [Hotel → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Prince+Smart+Inn+Osaka+Yodoyabashi&destination=Kuromon+Market&travelmode=transit) · [Kuromon → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Osaka+Castle&travelmode=transit) · [Castle → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Shinsekai+Osaka&travelmode=transit) · [Shinsekai → Pokémon Center DX](https://www.google.com/maps/dir/?api=1&origin=Shinsekai+Osaka&destination=Pokemon+Center+Osaka+DX&travelmode=transit) · [🚶 Pokémon Center → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Pokemon+Center+Osaka+DX&destination=Dotonbori&travelmode=walking) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Misono+Building+Namba&destination=Prince+Smart+Inn+Osaka+Yodoyabashi&travelmode=transit)
+
 - Kuromon Market, Osaka Castle, Shinsekai kushikatsu.
 - **Pokémon Center Osaka DX** (Daimaru Shinsaibashi, a few minutes' walk from Dotonbori), walk-in. This is the Pokémon stop that replaced Mega Tokyo; the Pokémon Café is next door if a cancellation comes up.
 - **Saturday night, go all in:** Ura-Namba, Misonobiru, karaoke nomihodai, Kinryu Ramen.
@@ -188,6 +206,8 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 
 ### Day 9 · Sun Dec 13 — Osaka → Hakone · art, then Lake Ashi
 🗺️ **[Day 9 map](https://www.google.com/maps/dir/Prince+Smart+Inn+Osaka+Yodoyabashi/Shin-Osaka+Station/Odawara+Station/Hakone-Yumoto+Station/Hakone+Open-Air+Museum/Gora+Station/The+Prince+Hakone+Lake+Ashinoko)** — every stop in order.
+
+🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Prince+Smart+Inn+Osaka+Yodoyabashi&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [Odawara → Hakone-Yumoto](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Hakone-Yumoto+Station&travelmode=transit) · [Hakone-Yumoto → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=Hakone-Yumoto+Station&destination=Hakone+Open-Air+Museum&travelmode=transit) · [🚕 Gora → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
 
 - **07:40** Check out; Midosuji Line from Yodoyabashi straight to Shin-Osaka (~15 min). Leave time to cross to the Shinkansen gates with the suitcases.
 - **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. Suitcases go behind your last-row seats. Fuji shows on the **left (D/E side)** around Shin-Fuji, ~10:00. Sleep off last night.
@@ -199,6 +219,8 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 
 ### Day 10 · Mon Dec 14 — Hakone · 🗻 Mt. Fuji morning, move to Yunohana
 🗺️ **[Day 10 map](https://www.google.com/maps/dir/The+Prince+Hakone+Lake+Ashinoko/Hakone+Sightseeing+Cruise+Moto-Hakone+Port/Togendai+Port/Owakudani/Togendai+Port/Hakone+Shrine/The+Prince+Hakone+Lake+Ashinoko/Hakone+Yunohana+Prince+Hotel)** — every stop in order.
+
+🚆 **Day 10 transit:** [Hotel → Moto-Hakone pier](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&travelmode=transit) · [Moto-Hakone → Togendai (pirate ship)](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=Togendai+Port&travelmode=transit) · [Togendai → Owakudani (ropeway)](https://www.google.com/maps/dir/?api=1&origin=Togendai+Port&destination=Owakudani&travelmode=transit) · [🚶 Moto-Hakone → Hakone Shrine](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=Hakone+Shrine&travelmode=walking) · [Shrine → hotel](https://www.google.com/maps/dir/?api=1&origin=Hakone+Shrine&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=transit) · [🚕 The Prince Hakone → Yunohana](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Hakone+Yunohana+Prince+Hotel&travelmode=driving)
 
 - **08:30** Check out of The Prince Hakone and **leave your bags at the front desk**. Checkout is 11:00 and the loop takes longer than that.
 - **08:45** Hotel's free loop bus to **Moto-Hakone**. Board the **pirate ship at Moto-Hakone**, not at Hakone-en next to the hotel (Hakone-en is a different boat company, not on the Free Pass).
@@ -214,6 +236,8 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 
 ### Day 11 · Tue Dec 15 — Fly out from Hakone
 🗺️ **[Day 11 map](https://www.google.com/maps/dir/Hakone+Yunohana+Prince+Hotel/Odawara+Station/Tokyo+Station/Narita+International+Airport+Terminal+2)** — every stop in order.
+
+🚆 **Day 11 transit:** [🚕 Yunohana → Odawara](https://www.google.com/maps/dir/?api=1&origin=Hakone+Yunohana+Prince+Hotel&destination=Odawara+Station&travelmode=driving) · [Odawara → Tokyo (Kodama 800)](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Narita T2 (N'EX 15)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Narita+International+Airport+Terminal+2&travelmode=transit)
 
 - **07:00** Breakfast at Yunohana. Skip the long soak this morning.
 - **07:45** **Taxi** from the hotel to **Odawara Station** (~40 min). Book it through the hotel ahead of time and ask for a **jumbo taxi** (or two regular taxis) for 4 people plus big suitcases; ~¥9,000 per regular car, more for a jumbo. The hotel's own shuttle to Odawara leaves at 10:45, which is too late for the flight. The local bus isn't practical with big suitcases.

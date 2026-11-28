@@ -241,8 +241,10 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - **~11:15** At Hakone-Yumoto, drop the big bags at the **[Hakone Luggage Transport Service](https://www.hakonenavi.jp/hakone-luggage-transport-service/en/)** counter in the station (**by 12:00**). They deliver them to The Prince Hakone after 15:00. ~¥2,500 per large bag (up to 200 cm / 30 kg); you can book online the same morning. Then continue up to **Chokoku-no-mori** with day bags (~45 min).
 - **~12:00** **Hakone Open-Air Museum**: sculpture on the hillside, the Picasso pavilion, a hot-spring footbath. Lunch in Gora.
 - **~15:00** Down to the lake: taxi from Gora to The Prince Hakone (~20–25 min, split four ways) or Hakone Tozan bus to Moto-Hakone, then the hotel's free loop bus.
-- **15:30** Check in **The Prince Hakone Lake Ashinoko** (booked on Stages): yukata, onsen, soak again under the stars. Lake Ashi is right there.
-- **Dinner:** the hotel can't do dinner for us (room-only rate, and they said no). Eat an early dinner in Gora before heading down, or at Moto-Hakone on the loop bus (most places close by ~18:00–19:00), or stock up on konbini food in Gora.
+- **15:30** Check in **The Prince Hakone Lake Ashinoko** (booked on Stages). Change into the yukata; ask the desk for the onsen hours.
+- **~16:00** ♨️ **First soak** as the light goes over Lake Ashi (sunset ~16:30).
+- **Dinner:** the hotel can't do dinner for us (room-only rate, and they said no). Eat an early dinner in Gora before heading down, or at Moto-Hakone on the loop bus (most places close by ~18:00–19:00), or stock up on konbini food in Gora and eat in the room.
+- **~20:30** ♨️ **Night soak** under the stars, then an early night: the bath is at sunrise tomorrow.
 
 ### Day 10 · Mon Dec 14 — Hakone · 🗻 Mt. Fuji morning, move to Yunohana
 🗺️ **[Day 10 map](https://www.google.com/maps/dir/The+Prince+Hakone+Lake+Ashinoko/Hakone+Yunohana+Prince+Hotel/Hakone+Sightseeing+Cruise+Moto-Hakone+Port/Togendai+Port/Owakudani/Togendai+Port/Hakone+Shrine/Hakone+Yunohana+Prince+Hotel)** — every stop in order.
@@ -250,6 +252,7 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 🚆 **Day 10 transit:** [🚕 The Prince Hakone → Yunohana](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Hakone+Yunohana+Prince+Hotel&travelmode=driving) · [Yunohana → Moto-Hakone pier](https://www.google.com/maps/dir/?api=1&origin=Hakone+Yunohana+Prince+Hotel&destination=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&travelmode=transit) · [Moto-Hakone → Togendai (pirate ship)](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=Togendai+Port&travelmode=transit) · [Togendai → Owakudani (ropeway)](https://www.google.com/maps/dir/?api=1&origin=Togendai+Port&destination=Owakudani&travelmode=transit) · [🚶 Moto-Hakone → Hakone Shrine](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=Hakone+Shrine&travelmode=walking) · [Shrine → Yunohana](https://www.google.com/maps/dir/?api=1&origin=Hakone+Shrine&destination=Hakone+Yunohana+Prince+Hotel&travelmode=transit)
 
 The Prince Hakone **won't hold bags after checkout or book taxis**, so the suitcases go to Yunohana first and the lake loop starts from there.
+- **06:30** ♨️ **Sunrise soak** at The Prince Hakone (sunrise ~06:45). On a clear morning **Fuji shows across Lake Ashi**. Pack before you go down.
 - **08:30** Check out of The Prince Hakone **with all the bags** and take a **taxi to Yunohana Prince Hotel** in Ashinoyu (~15–20 min). Four people plus four big suitcases need a **jumbo taxi or two cars, booked ahead**: ask Yunohana to arrange it, or book **Hakone Tozan Taxi**'s 9-seat jumbo at least a day ahead ([hakone-ms.co.jp](https://www.hakone-ms.co.jp/eng/index.html), 0465-22-1311, Japanese only).
 - **~09:00** Leave the bags at the **Yunohana front desk** (check-in is 15:00; Prince hotels hold luggage for early arrivals, but confirm it in the email to Yunohana).
 - **~09:15** Yunohana's free car to the **Ashi-no-yu** bus stop (~5 min), then **Hakone Tozan Bus route H** or Izu Hakone Bus route Z to **Moto-Hakone** (~20 min, Free Pass).
@@ -257,14 +260,17 @@ The Prince Hakone **won't hold bags after checkout or book taxis**, so the suitc
 - **~10:45** **Hakone Ropeway** Togendai → **Owakudani** (black eggs, steam vents, Fuji) and back. **Dec 7–24 the Owakudani → Sounzan half is a replacement bus**, so go up and back from Togendai. Ropeway hours in December: 09:00–16:15.
 - **~12:30** Pirate ship back to **Moto-Hakone**, lunch, then the **Hakone Shrine** gate on the water.
 - **~14:30** Bus H or Z from Moto-Hakone to **Ashi-no-yu** (~20 min), call **0460-83-5112** for the free pickup (~5 min). Check in from 15:00; **before 18:00** if you want dinner (last order 18:00).
-- **19:00** Last dinner + long soak, one of the highest open-air baths in Hakone. Cloudy morning? Do the loop in the afternoon instead (last ropeway 16:15); the 2-day Free Pass covers the 13th and 14th.
+- **~15:30** ♨️ **Long soak** at Yunohana: this is the main relaxing evening of the trip. Want more of it? Skip the Owakudani ropeway and you're back by ~12:30; ask Yunohana if you can use the baths before check-in.
+- **18:00** Last dinner of the trip.
+- **~20:00** ♨️ **Night soak** in the open-air bath, one of the highest in Hakone. Cloudy morning earlier? Do the lake loop in the afternoon instead (last ropeway 16:15); the 2-day Free Pass covers the 13th and 14th.
 
 ### Day 11 · Tue Dec 15 — Fly out from Hakone
 🗺️ **[Day 11 map](https://www.google.com/maps/dir/Hakone+Yunohana+Prince+Hotel/Odawara+Station/Tokyo+Station/Narita+International+Airport+Terminal+2)** — every stop in order.
 
 🚆 **Day 11 transit:** [🚕 Yunohana → Odawara](https://www.google.com/maps/dir/?api=1&origin=Hakone+Yunohana+Prince+Hotel&destination=Odawara+Station&travelmode=driving) · [Odawara → Tokyo (Kodama 800)](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Narita T2 (N'EX 15)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Narita+International+Airport+Terminal+2&travelmode=transit)
 
-- **07:00** Breakfast at Yunohana. Skip the long soak this morning.
+- **~06:15** ♨️ **Quick last soak** if the bath is open that early (check the hours at check-in). Pack the night before.
+- **07:00** Breakfast at Yunohana.
 - **07:45** **Taxi** from the hotel to **Odawara Station** (~40 min). Book it through the hotel ahead of time and ask for a **jumbo taxi** (or two regular taxis) for 4 people plus big suitcases; ~¥9,000 per regular car, more for a jumbo. The hotel's own shuttle to Odawara leaves at 10:45, which is too late for the flight. The local bus isn't practical with big suitcases.
 - **08:56** 🚆 **T9** Kodama 800, Odawara → Tokyo, arriving 09:30. QR tickets; suitcases behind your last-row seats.
 - **10:03** 🚆 **T10** Narita Express 15, Tokyo → Narita Airport Terminal 2·3, arriving **10:54**. E-ticket: everyone taps their own Suica at the JR gates for the fare. The N'EX platform is deep underground (Sobu Line platform 4); allow the full 30 minutes with bags. Cathay flies from **Terminal 2**: get off at Terminal 2·3, which is the stop before the last.

@@ -12,14 +12,6 @@
 
 Relaxed yet adventurous. Mt. Fuji up close at Kawaguchiko, Pokémon, Harry Potter, a full day at DisneySea, go-karts on an Odaiba circuit, Hakone hot springs with more Fuji views, and the best nightlife in Japan. The big night lands early (Osaka on Saturday), so you finish on an onsen soak instead of wrecked before a flight.
 
-**Energy flow:**
-```
-arrive Tokyo   MT.FUJI   DisneySea    →Kyoto   Kyoto   Nara→Osaka   OSAKA   HAKONE   HAKONE    fly
-   Dec 5    Kawaguchiko    Dec 8       Dec 9   Dec 10    Dec 11      Dec 12   onsen   Fuji+soak  Dec 15
-```
-
-Three peaks with recovery days beside each. Nothing punishing back to back.
-
 ---
 
 ## ✈️ Arrivals & Departures
@@ -35,8 +27,6 @@ Three peaks with recovery days beside each. Nothing punishing back to back.
 - **Rohan:** Continues to Mumbai (BOM)
 - **Abhinav, Saksham, Vansh:** Continue to Bangalore (BLR)
 
-Same flight out = easier last morning, no split groups.
-
 ---
 
 ## 🚨 What's left to book
@@ -44,8 +34,6 @@ Same flight out = easier last morning, no split groups.
 **Already booked on Stages (every night is covered):** Akihabara Washington Hotel (Dec 5–9), Amanek Kyoto (Dec 9–11), Prince Smart Inn Osaka Yodoyabashi (Dec 11–13), The Prince Hakone Lake Ashinoko (Dec 13–14), Yunohana Prince Hotel (Dec 14–15).
 
 **✅ Also booked:** 🗻 Fuji Excursion both ways on Mon Dec 7 (**T2** and **T3** below), 4 seats together, Fuji-side seats on the way out. 🚄 Nozomi Tokyo → Kyoto on Wed Dec 9 (**T4**), Hikari 642 Shin-Osaka → Odawara on Sun Dec 13 (**T7**) and Kodama 800 Odawara → Tokyo on Tue Dec 15 (**T9**), all 4 in one oversized-baggage row each time. 🚄 Narita Express 15 to the airport on Dec 15 (**T10**), 4 together. **Every train except the Skyliner is booked.** 🌇 Shibuya Sky on Sat Dec 5 at 19:00, 4 tickets (each under that person's passport). 🎄 **Tokyo DisneySea on Tue Dec 8**, 4 × 1-Day Passport (enter with the Tokyo Disney Resort app; tickets are on Stages). 🐱 **Pokémon Café Tokyo on Sun Dec 6 at 11:10** (meet 10:55), table for 4, 90-minute limit. ⚡ **Harry Potter Studio Tour on Sun Dec 6 at 14:00**, 4 tickets (one Klook order each; the QR vouchers are on Stages), plus a free **¥1,000 shop coupon** with each ticket.
-
-Times below are **Eastern**. Japan sales at 10:00 JST open at 20:00 Eastern the night before.
 
 ### Crucial first (these sell out fast)
 
@@ -83,7 +71,7 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
 ## 🚆 Train plan
 
-Every train ride on the trip. The days below refer to these IDs. "~" times are approximate (frequent trains, pick any near that time).
+Every train ride on the trip. The days below refer to these IDs. "~" times are approximate (frequent trains, pick any near that time). No JR Pass: the long trains are booked one by one, which works out cheaper.
 
 | ID | Date | Train | From → To | Dep → Arr | Ticket | Seats | Suica pays (each) |
 |----|------|-------|-----------|-----------|--------|-------|------|
@@ -101,26 +89,6 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 Backups: **T9/T10** slip → Kodama 09:14 + N'EX 10:33.
 
 **Suica on these rides: ~¥8,000 each.** Fares are approximate. The booked Fuji Excursion and N'EX seats don't include the fare, so it comes off Suica when you tap out. Add the local metros and buses (~¥800–1,000 a day in Tokyo, less in Kyoto and Osaka) and Fuji's local train and Red Line bus (~¥1,000) and you get the ~¥15,000–17,000 trip total in the Suica note above.
-
----
-
-## 🌤️ Expected weather
-
-Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan's weather agency expects early-to-mid December **warmer than normal** across Tokyo, Kyoto and Osaka, with more rain than usual on the Pacific side.
-
-| Day | Where | Expect |
-|-----|-------|--------|
-| Sat Dec 5 | Tokyo | Mostly dry, overcast later · ~17°C / 12°C |
-| Sun Dec 6 | Tokyo | Mixed, 25–60% chance of rain · ~15°C / 11°C. Harry Potter and teamLab are indoors; the karts are outdoors |
-| Mon Dec 7 | Fuji | **Wettest day so far, ~75% rain**. Kawaguchiko ~8°C by day, near 0°C after dark. Fuji may hide: check the forecast and Fuji webcams on Dec 3–4 |
-| Tue Dec 8 | DisneySea | Rain likely in the morning, clearing later · ~14°C / 10°C |
-| Wed Dec 9 | Kyoto | Showers possible · ~16°C / 11°C |
-| Thu Dec 10 | Kyoto | Cloudy, maybe afternoon rain · ~12–16°C / 6–10°C |
-| Fri Dec 11 | Nara → Osaka | Showers possible · ~12–15°C / 6–9°C |
-| Sat Dec 12 | Osaka | Mostly cloudy · ~12°C / 7°C |
-| Sun Dec 13 – Tue Dec 15 | Hakone | Beyond the forecast. Typical: ~8–10°C by day, around 0°C at night |
-
-**Pack:** layers and a compact umbrella for the cities (konbini sell them for ~¥500); a warm jacket, gloves and a hat for Fuji and Hakone; shoes that cope with wet pavement.
 
 ---
 
@@ -290,18 +258,6 @@ December has the best Fuji visibility of the year. Clear mornings are peak.
 
 ---
 
-## 🎢 The bookable experiences, in one place
-
-- **Tokyo DisneySea** (Dec 8) — ✅ booked, 4 × 1-Day Passport.
-- **Pokémon Café Tokyo** (Dec 6, 11:10) — ✅ booked, table for 4.
-- **Harry Potter Studio Tour** (Dec 6, 14:00) — ✅ booked, 4 tickets + 4 × ¥1,000 shop coupons.
-- **City Circuit Tokyo Bay** (Dec 6, ~19:00) — EV karts in Odaiba, no licence needed. Book from Nov 29 or walk in.
-- **teamLab Planets** (Dec 6, ~20:30) — timed entry.
-- **The viral sandwiches** (Dec 6) — no booking: fruit sando + konbini tamago sando.
-- **Nintendo TOKYO / Pokémon Center / Capcom** (Dec 5, PARCO 6F) — walk-in.
-
----
-
 ## 🏨 Where to Stay
 
 **Booked on Stages** (confirmations filed there). Two rooms where noted; Hakone is one room for four each night.
@@ -312,38 +268,7 @@ December has the best Fuji visibility of the year. Clear mornings are peak.
 - **Hakone night 1, Dec 13 to 14 · booked:** **The Prince Hakone Lake Ashinoko** — 1 Superior Twin Room for 4 (non-smoking). Lake Ashi shore. Bath tax ¥150 pp/night at the hotel.
 - **Hakone night 2, Dec 14 to 15 · booked:** **Yunohana Prince Hotel** (Hakone Yunohana Prince Hotel) — 1 Japanese-style room for 4 (non-smoking). In Ashinoyu, ~20 min by bus from Moto-Hakone; free pickup from the Ashi-no-yu bus stop (call 0460-83-5112). Dinner guests must check in before 18:00. Hotel shuttles to and from Odawara run at fixed times (14:00 up, 10:45 down) and don't fit this trip.
 
-The trip ends in Hakone. No Tokyo hotel on Dec 14–15; fly out from Narita the morning of Dec 15.
-
----
-
-## 💰 Budget (per person, excl. international flights)
-
-| Item | Cost |
-|------|------|
-| Hotels, all 10 nights | booked, see Stages |
-| Mt. Fuji day trip (trains + lunch + entry) | ~¥12k |
-| DisneySea + Harry Potter + teamLab + Shibuya Sky + karts | ~¥32k |
-| Trains (individual + Hakone Pass + Dec 15 taxi) | ~¥42.5k |
-| Food / nightlife / other activities | ¥12k to 20k / day range |
-| **TOTAL (no flights, no hotels)** | **~¥200k to 280k** |
-
-City accommodation tax and Hakone bath/onsen tax are paid at the hotels.
-
----
-
-## 🚆 Trains: Buy Individual Tickets, NOT the JR Pass
-
-| Leg | Cost |
-|-----|------|
-| Tokyo → Kyoto | ~¥13,500 |
-| Kyoto → Nara → Osaka | ~¥1,800 |
-| Osaka → Odawara (**Hikari/Kodama only**) | ~¥12,500 |
-| Hakone Free Pass (2-day, **from Odawara**) | ~¥6,000 |
-| Yunohana → Odawara taxi (shared by 4) | ~¥2,250 |
-| Odawara → Tokyo Shinkansen + N'EX Tokyo → Narita | ~¥6,500 |
-| **Total** | **~¥42,550** |
-
-The JR Pass is ~¥50k and skips Nozomi. **Nozomi skips Odawara**, so book Hikari/Kodama for Osaka → Hakone. Buy the Free Pass **from Odawara**, not Shinjuku (you arrive and leave by Shinkansen). The 2-day pass covers Dec 13–14 only; on Dec 15 the taxi to Odawara is separate.
+The trip ends in Hakone. No Tokyo hotel on Dec 14–15; fly out from Narita the morning of Dec 15. City accommodation tax and the Hakone bath/onsen tax are paid at the hotels, in cash.
 
 ---
 
@@ -360,7 +285,26 @@ The JR Pass is ~¥50k and skips Nozomi. **Nozomi skips Odawara**, so book Hikari
 
 ## 🎒 Pack for December
 
-Real jacket + gloves + hat (December is cold), kairo heat packs, comfy shoes (20k+ steps daily), slip-ons (ryokan/temples), portable battery, roll-up pants (teamLab), passport for tax-free, a small bag for trash.
+Real jacket + gloves + hat (Fuji and Hakone drop to ~0°C at night), layers for the cities, a compact umbrella (konbini sell them for ~¥500), kairo heat packs, comfy shoes that cope with wet pavement (20k+ steps daily), slip-ons (ryokan/temples), portable battery (carry-on only), roll-up pants (teamLab), passport for tax-free, a small bag for trash.
+
+---
+
+## 🌤️ Expected weather
+
+Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan's weather agency expects early-to-mid December **warmer than normal** across Tokyo, Kyoto and Osaka, with more rain than usual on the Pacific side.
+
+| Day | Where | Expect |
+|-----|-------|--------|
+| Sat Dec 5 | Tokyo | Mostly dry, overcast later · ~17°C / 12°C |
+| Sun Dec 6 | Tokyo | Mixed, 25–60% chance of rain · ~15°C / 11°C. Harry Potter and teamLab are indoors; the karts are outdoors |
+| Mon Dec 7 | Fuji | **Wettest day so far, ~75% rain**. Kawaguchiko ~8°C by day, near 0°C after dark. Fuji may hide: check the forecast and Fuji webcams on Dec 3–4 |
+| Tue Dec 8 | DisneySea | Rain likely in the morning, clearing later · ~14°C / 10°C |
+| Wed Dec 9 | Kyoto | Showers possible · ~16°C / 11°C |
+| Thu Dec 10 | Kyoto | Cloudy, maybe afternoon rain · ~12–16°C / 6–10°C |
+| Fri Dec 11 | Nara → Osaka | Showers possible · ~12–15°C / 6–9°C |
+| Sat Dec 12 | Osaka | Mostly cloudy · ~12°C / 7°C |
+| Sun Dec 13 – Tue Dec 15 | Hakone | Beyond the forecast. Typical: ~8–10°C by day, around 0°C at night |
+
 ---
 
 **Fixed points:** the flights (NRT arrivals/departures), Mt. Fuji Dec 7, DisneySea Dec 8 (booked), Hakone Dec 13 to 15 (hotels booked on Stages). Everything else can flex.

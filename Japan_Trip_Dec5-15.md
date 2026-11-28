@@ -132,7 +132,7 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 ### Day 3 · Mon Dec 7 — 🗻 Mt. Fuji Day Trip (Kawaguchiko + Chureito Pagoda)
 🗺️ **[Day 3 map](https://www.google.com/maps/dir/Shinjuku+Station/Shimoyoshida+Station+Fujiyoshida/Chureito+Pagoda/Kawaguchiko+Station/Kawaguchiko+Sightseeing+Boat/Oishi+Park/Kawaguchiko+Station/Omoide+Yokocho/Shinjuku+Golden+Gai/Akihabara+Washington+Hotel)** — every stop in order.
 
-- **08:50** Leave the hotel for Shinjuku (JR Chuo Rapid from Kanda/Ochanomizu or the Sobu Line, ~20 min). Everyone taps their own Suica at the JR gates.
+- **08:30** Leave the hotel for Shinjuku (JR Chuo Rapid from Kanda/Ochanomizu or the Sobu Line, ~20 min). Everyone taps their own Suica at the JR gates.
 - **09:30** 🚆 **T2** Fuji Excursion 11 from Shinjuku, straight through to Shimoyoshida. Board **cars 1–3 only** (the rest of the train may split off at Otsuki). Watch the **left** windows from Mitsutoge onward.
 - **11:14** Arrive Shimoyoshida, tap out.
 - **11:30** Walk up to **Chureito Pagoda** (15 min, then ~400 steps) → THE iconic Mt. Fuji shot (5-story pagoda with Fuji behind).

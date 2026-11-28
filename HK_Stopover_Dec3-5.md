@@ -9,6 +9,7 @@
 ## ✈️ The Flights (Cathay Pacific via Hong Kong)
 
 **Inbound:**
+- **Dec 3** CX624: Bengaluru → **Hong Kong 09:10**
 - **Dec 3** CX660: Mumbai 02:00 → **Hong Kong 09:55**
 - Land morning, full afternoon to settle in + explore
 
@@ -23,7 +24,7 @@
 ### **Day 1 · Thu Dec 3** — Arrive Hong Kong
 *Pace: Chill. Settle in, explore, adjust to time zone.*
 
-- **09:55** — Land Hong Kong (CX660 from Mumbai)
+- **09:10 / 09:55** — Land Hong Kong (CX624 from Bengaluru, CX660 from Mumbai); meet at arrivals
 - **11:00** — Clear customs, Airport Express to hotel (~25 min to Hong Kong Station or Kowloon)
 - **Afternoon** — Drop bags, wander the neighborhood
   - **Tsim Sha Tsui waterfront** for the skyline view across Victoria Harbour

@@ -2,7 +2,7 @@
 
 **The Opening Act:** Two nights in Hong Kong on the way to Japan, with a full Hong Kong Disneyland day. Rohan, Abhinav and Saksham; Vansh flies straight to Tokyo and meets everyone at Narita on Dec 5.
 
-**Status (Dec 1):** ✅ Flights booked. ✅ **Hotel: Ramada Hong Kong Grand View**, North Point, Dec 3–5 (on Stages). ✅ **Hong Kong Disneyland, Fri Dec 4**: Early Park Entry passes for **Abhinav and Rohan** (via Klook, tickets on Stages). ❓ Saksham isn't on that booking yet.
+**Status (Dec 4):** ✅ Flights booked. ✅ **Hotel: Ramada Hong Kong Grand View**, North Point, Dec 3–5 (on Stages). ✅ **Hong Kong Disneyland, Fri Dec 4**: Early Park Entry passes for **Abhinav, Rohan and Saksham** (via Klook, tickets on Stages).
 
 ---
 
@@ -39,8 +39,7 @@
 *Pace: Full park day. The newest "World of Frozen" land is here.*
 
 - **07:30** — Leave hotel
-- **08:30** — At the gate. ✅ **Booked: Early Park Entry passes** (Abhinav and Rohan; the tickets are on Stages), so you're in before the regular opening. Check the entry time on the ticket and in the app.
-- **Saksham:** buy a dated ticket for Fri Dec 4 if you're going too (Klook or the Disneyland site, ~HK$639–699), ideally the same Early Park Entry type so you go in together.
+- **08:30** — At the gate. ✅ **Booked: Early Park Entry passes** (Abhinav, Rohan and Saksham; the tickets are on Stages), so you're in before the regular opening. Check the entry time on the ticket and in the app.
 - **All day:**
   - **World of Frozen** (opened 2023) — Arendelle village, Frozen Ever After boat ride, Wandering Oaken's Sliding Sleighs
   - **Mystic Manor** — Hong Kong exclusive, trackless dark ride (one of the best Disney attractions anywhere)
@@ -131,8 +130,7 @@ Add this to the Japan budget.
 ## ✅ Hong Kong Checklist
 
 **Before you fly:**
-- [x] **Hong Kong Disneyland tickets** for Fri Dec 4: Abhinav and Rohan (Early Park Entry, on Stages)
-- [ ] Saksham's Disneyland ticket, if he's going
+- [x] **Hong Kong Disneyland tickets** for Fri Dec 4: all three (Early Park Entry, on Stages)
 - [x] **Hotel in Hong Kong** for Dec 3 & 4: Ramada Hong Kong Grand View, North Point (on Stages)
 - [ ] Download **Hong Kong Disneyland app**
 - [ ] Check **Airport Express** pre-booking discounts

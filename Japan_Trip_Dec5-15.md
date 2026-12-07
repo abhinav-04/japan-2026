@@ -10,7 +10,7 @@
 
 ## 🎯 The Plan
 
-Relaxed yet adventurous. Mt. Fuji up close at Kawaguchiko, Pokémon, Harry Potter, a full day at DisneySea, go-karts on an Odaiba circuit, Hakone hot springs with more Fuji views, and the best nightlife in Japan. The big night lands early (Osaka on Saturday), so you finish on an onsen soak instead of wrecked before a flight.
+Relaxed yet adventurous. Pokémon, Harry Potter, a full day at DisneySea, go-karts on an Odaiba circuit, Hakone hot springs with Fuji across Lake Ashi, and the best nightlife in Japan. The big night lands early (Osaka on Saturday), so you finish on an onsen soak instead of wrecked before a flight.
 
 ---
 
@@ -31,9 +31,9 @@ Relaxed yet adventurous. Mt. Fuji up close at Kawaguchiko, Pokémon, Harry Potte
 
 ## 🚨 What's left to book
 
-**Already booked on Stages (every night is covered):** Akihabara Washington Hotel (Dec 5–9), Amanek Kyoto (Dec 9–11), Prince Smart Inn Osaka Yodoyabashi (Dec 11–13), The Prince Hakone Lake Ashinoko (Dec 13–14), Yunohana Prince Hotel (Dec 14–15).
+**Already booked on Stages (every night is covered):** Akihabara Washington Hotel (Dec 5–9), Hotel Granvia Kyoto (Dec 9–11), Grand Prince Hotel Osaka Bay (Dec 11–13), The Prince Hakone Lake Ashinoko (Dec 13–14), Yunohana Prince Hotel (Dec 14–15).
 
-**✅ Also booked:** 🗻 Fuji Excursion both ways on Mon Dec 7 (**T2** and **T3** below), 4 seats together, Fuji-side seats on the way out. 🚄 Nozomi Tokyo → Kyoto on Wed Dec 9 (**T4**), Hikari 642 Shin-Osaka → Odawara on Sun Dec 13 (**T7**) and Kodama 800 Odawara → Tokyo on Tue Dec 15 (**T9**), all 4 in one oversized-baggage row each time. 🚄 Narita Express 15 to the airport on Dec 15 (**T10**), 4 together. **Every train except the Skyliner is booked.** 🌇 Shibuya Sky on Sat Dec 5 at 19:00, 4 tickets (each under that person's passport). 🎄 **Tokyo DisneySea on Tue Dec 8**, 4 × 1-Day Passport (enter with the Tokyo Disney Resort app; tickets are on Stages). 🐱 **Pokémon Café Tokyo on Sun Dec 6 at 11:10** (meet 10:55), table for 4, 90-minute limit. ⚡ **Harry Potter Studio Tour on Sun Dec 6 at 14:00**, 4 tickets (one Klook order each; the QR vouchers are on Stages), plus a free **¥1,000 shop coupon** with each ticket.
+**✅ Also booked:** 🚄 Nozomi Tokyo → Kyoto on Wed Dec 9 (**T4**), Hikari 642 Shin-Osaka → Odawara on Sun Dec 13 (**T7**) and Kodama 800 Odawara → Tokyo on Tue Dec 15 (**T9**), all 4 in one oversized-baggage row each time. 🚄 Narita Express 15 to the airport on Dec 15 (**T10**), 4 together. **Every remaining train is booked.** (The Fuji Excursion trips on Dec 7 were cancelled: Fuji was hidden in cloud. See Day 3.) 🌇 Shibuya Sky on Sat Dec 5 at 19:00, 4 tickets (each under that person's passport). 🎄 **Tokyo DisneySea on Tue Dec 8**, 4 × 1-Day Passport (enter with the Tokyo Disney Resort app; tickets are on Stages). 🐱 **Pokémon Café Tokyo on Sun Dec 6 at 11:10** (meet 10:55), table for 4, 90-minute limit. ⚡ **Harry Potter Studio Tour on Sun Dec 6 at 14:00**, 4 tickets (one Klook order each; the QR vouchers are on Stages), plus a free **¥1,000 shop coupon** with each ticket.
 
 ### Crucial first (these sell out fast)
 
@@ -56,9 +56,9 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 **Day-of, no reservation:** Kyoto → Nara → Osaka (IC card). Hakone Free Pass **from Odawara**, 2-day, buy Dec 13 at the station (~¥6,000). It covers Dec 13–14 only.
 
 **Before you fly:**
-- **💳 Suica, one each.** It pays for trains, metros, buses, lockers and konbini all trip. The Fuji Excursion and Narita Express seats cover the seat only, so each person's Suica pays the fare at the gate (~¥2,400 each way to Fuji, ~¥1,400 to Narita). Keep at least ¥1,500 on it for the last day.
+- **💳 Suica, one each.** It pays for trains, metros, buses, lockers and konbini all trip. The Narita Express seats cover the seat only, so each person's Suica pays the fare at the gate (~¥1,400 to Narita). Keep at least ¥1,500 on it for the last day.
   - **Everyone has an iPhone:** Wallet → **+** → Transit Card → **Suica**, then top up with Apple Pay (most foreign cards work; if yours is declined, top up with cash at any station machine). Turn on **Express Mode** so you tap without unlocking.
-  - **How much:** fares come to ~¥15,000–17,000 each for the whole trip. Load ~¥5,000 to start, top up to ~¥8,000 the night before Fuji (Dec 6), and keep ¥1,500+ for Dec 15. Don't overload: a leftover Wallet balance is hard to refund once you leave Japan.
+  - **How much:** with Fuji off, fares come to ~¥10,000–12,000 each for the whole trip. Load ~¥5,000 to start, top up as you go, and keep ¥1,500+ for Dec 15. Don't overload: a leftover Wallet balance is hard to refund once you leave Japan.
   - Tap in **and** out on every ride, each person with their own phone (one Suica can't pay for two).
   - **Don't use Suica for:**
     - **Shinkansen (Dec 9, 13, 15):** scan your **SmartEX QR ticket** (SmartEX → My Trips → Details; one per person, print a backup). It includes the fare. At transfer gates inside a station (e.g. Tokyo Station on Dec 9 and 15), scan the QR **and** tap Suica together: Suica pays the local train on the other side.
@@ -75,7 +75,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 
 **How the tickets work: there are only four kinds.**
 - 🟦 **QR code** (T4, T7, T9: the Shinkansen bullet trains). **SmartEX** is just the website we booked them on, **not a card**. Each of us gets our own **QR code**: Vansh opens SmartEX → My Trips → Details and sends everyone theirs (screenshot it, and print a backup). At the Shinkansen gate, hold your QR code over the reader. The QR is the whole ticket, fare and seat, so **no Suica for the bullet train itself**.
-- 🟩 **Tap Suica, seat already reserved** (T2, T3, T10: the Fuji Excursion and the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
+- 🟩 **Tap Suica, seat already reserved** (T10: the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
 - ⬜ **Tap Suica, no booking** (T5, T6, and every local train, subway and bus). Tap in, tap out.
 - 🟨 **A paper pass or ticket** (T8: the **Hakone Free Pass**, bought at Odawara on Dec 13; T1: the **Skyliner ticket**, not booked yet).
 
@@ -84,11 +84,11 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 | ID | Date | Train | From → To | Dep → Arr | Booked? | At the gate | Suica pays (each) | Seats |
 |----|------|-------|-----------|-----------|---------|-------------|-------------------|-------|
 | **T1** | Sat Dec 5 | Skyliner | Narita Airport T2·3 → Keisei Ueno | ~15:00 → ~15:45 | ❌ To book | 🟨 Skyliner ticket | ~¥160 for Ueno → Akihabara after. Skip the Skyliner and the slower Access Express is ~¥1,300 on Suica | Reserved; luggage space on board |
-| **T2** | Mon Dec 7 | **Fuji Excursion 11** | Shinjuku → Shimoyoshida | **09:30 → 11:14** | ✅ | 🟩 Tap Suica | **~¥2,300** (tap in at Akihabara, out at Shimoyoshida) | 4 together, Fuji side (D/C) |
-| **T3** | Mon Dec 7 | **Fuji Excursion 48** | Kawaguchiko → Shinjuku | **17:41 → 19:48** | ✅ | 🟩 Tap Suica | **~¥2,400** | 4 together |
+| ~~**T2**~~ | Mon Dec 7 | ~~Fuji Excursion 11~~ | Shinjuku → Shimoyoshida | 09:30 → 11:14 | ❌ Cancelled | — | — | — |
+| ~~**T3**~~ | Mon Dec 7 | ~~Fuji Excursion 48~~ | Kawaguchiko → Shinjuku | 17:41 → 19:48 | ❌ Cancelled | — | — | — |
 | **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together) | ~¥160, only for Akihabara → Tokyo | All 4 in one oversized-baggage last row, both sides of the aisle |
 | **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | No booking needed | ⬜ Tap Suica | ~¥760 | — |
-| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥240 subway to Yodoyabashi | — |
+| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥400 subway and New Tram to the hotelyabashi | — |
 | **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ | 🟦 QR code | ~¥240, only for the subway to Shin-Osaka | All 4 in one oversized-baggage last row |
 | **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto → Chokoku-no-mori | ~10:50 → ~12:00 (with the luggage drop at Hakone-Yumoto) | Buy the pass at Odawara | 🟨 Hakone Free Pass | ¥0 | — |
 | **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together, for the N'EX) | ¥0 | All 4 in one oversized-baggage last row |
@@ -96,7 +96,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 
 Backups: **T9/T10** slip → Kodama 09:14 + N'EX 10:33.
 
-**Suica on these rides: ~¥8,000 each** (fares approximate). Add the local metros and buses (~¥800–1,000 a day in Tokyo, less in Kyoto and Osaka) and Fuji's local train and Red Line bus (~¥1,000) and you get the ~¥15,000–17,000 trip total in the Suica note above.
+**Suica on these rides: ~¥3,300 each** (fares approximate). Add the local metros and buses (~¥800–1,000 a day in Tokyo, less in Kyoto and Osaka) and you get the ~¥10,000–12,000 trip total in the Suica note above.
 
 ---
 
@@ -104,7 +104,7 @@ Backups: **T9/T10** slip → Kodama 09:14 + N'EX 10:33.
 
 Each day has two kinds of Google Maps link:
 - **🗺️ Day map:** all of that day's stops in order. Google Maps can't plan transit across several stops at once, so it opens in driving view.
-- **🚆 Day transit:** one link per leg, opening straight in transit directions (🚶 = walk it, 🚕 = the planned taxi). Tap **Leave now → Depart at** and set the time from the schedule to see the exact trains. For the booked trains (Fuji Excursion, Shinkansen, N'EX), pick the option with your booked train in it.
+- **🚆 Day transit:** one link per leg, opening straight in transit directions (🚶 = walk it, 🚕 = the planned taxi). Tap **Leave now → Depart at** and set the time from the schedule to see the exact trains. For the booked trains (Shinkansen, N'EX), pick the option with your booked train in it.
 
 ### Day 1 · Sat Dec 5 — Arrive Tokyo & ease in
 🗺️ **[Day 1 map](https://www.google.com/maps/dir/Narita+International+Airport+Terminal+2/Keisei-Ueno+Station/Akihabara+Washington+Hotel/Shibuya+PARCO/Shibuya+Scramble+Square/Nonbei+Yokocho+Shibuya/Akihabara+Washington+Hotel)** — every stop in order.
@@ -135,25 +135,33 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - **~19:15** **City Circuit Tokyo Bay**: electric go-karts on a real outdoor track at night, up to 50 km/h. No licence needed, gear provided. Take the 20-min session (17 min of driving).
 - **~20:00** The life-size **Gundam** at DiverCity (5 min walk). A quick look: teamLab's last entry is 21:00.
 - **~20:30** Yurikamome Aomi → Shin-Toyosu (~10 min). **teamLab Planets** (timed, wear roll-up pants). Last entry 21:00, closes 22:00.
-- **~22:00** Late dinner in Toyosu, then back to Akihabara (~30 min). The Fuji train leaves Shinjuku at 09:30 tomorrow, about 20 min from Akihabara on the JR Chuo Line.
+- **~22:00** Late dinner in Toyosu, then back to Akihabara (~30 min). Tomorrow starts ~09:00 with fruit sandwiches at Tokyo Station.
 
-### Day 3 · Mon Dec 7 — 🗻 Mt. Fuji Day Trip (Kawaguchiko + Chureito Pagoda)
-🗺️ **[Day 3 map](https://www.google.com/maps/dir/Shinjuku+Station/Shimoyoshida+Station+Fujiyoshida/Chureito+Pagoda/Kawaguchiko+Station/Kawaguchiko+Sightseeing+Boat/Oishi+Park/Kawaguchiko+Station/Omoide+Yokocho/Shinjuku+Golden+Gai/Akihabara+Washington+Hotel)** — every stop in order.
+### Day 3 · Mon Dec 7 — Tokyo west side: cameras, samurai, Harajuku sweets, Shibuya & Shinjuku at night
+**The Fuji trip is off.** The Kawaguchiko webcams showed Fuji completely hidden in cloud on the morning of Dec 7, with cloud forecast all day, so both Fuji Excursion trains were cancelled. Instead: a day in Shinjuku, Harajuku and Shibuya, all 4–7 min apart on the JR Yamanote Line, with a 30-min buffer after every stop. No beef anywhere. Done by 22:00.
 
-🚆 **Day 3 transit:** [Hotel → Shinjuku](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Shinjuku+Station&travelmode=transit) · [Shinjuku → Shimoyoshida (Fuji Excursion 11)](https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Station&destination=Shimoyoshida+Station+Fujiyoshida&travelmode=transit) · [🚶 Station → Chureito Pagoda](https://www.google.com/maps/dir/?api=1&origin=Shimoyoshida+Station+Fujiyoshida&destination=Chureito+Pagoda&travelmode=walking) · [Shimoyoshida → Kawaguchiko](https://www.google.com/maps/dir/?api=1&origin=Shimoyoshida+Station+Fujiyoshida&destination=Kawaguchiko+Station&travelmode=transit) · [Kawaguchiko → boat pier](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko+Station&destination=Kawaguchiko+Sightseeing+Boat&travelmode=transit) · [Pier → Oishi Park](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko+Sightseeing+Boat&destination=Oishi+Park&travelmode=transit) · [Oishi Park → Kawaguchiko](https://www.google.com/maps/dir/?api=1&origin=Oishi+Park&destination=Kawaguchiko+Station&travelmode=transit) · [Kawaguchiko → Shinjuku (Fuji Excursion 48)](https://www.google.com/maps/dir/?api=1&origin=Kawaguchiko+Station&destination=Shinjuku+Station&travelmode=transit) · [Golden Gai → hotel](https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Golden+Gai&destination=Akihabara+Washington+Hotel&travelmode=transit)
+🗺️ **[Day 3 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Tokyo+Station+Ichibangai/Yodobashi+Camera+Shinjuku+West+Main+Store/Samurai+Museum+Tokyo+Shinjuku/Tempura+Shinjuku+Tsunahachi/Meiji+Jingu/Takeshita+Street/Ichiran+Shibuya/FLIPPER'S+Shibuya/Karaoke-kan+Shibuya/Omoide+Yokocho/Shinjuku+Golden+Gai/Akihabara+Washington+Hotel)** — every stop in order.
 
-- **08:30** Leave the hotel for Shinjuku (JR Chuo Rapid from Kanda/Ochanomizu or the Sobu Line, ~20 min). Everyone taps their own Suica at the JR gates.
-- **09:30** 🚆 **T2** Fuji Excursion 11 from Shinjuku, straight through to Shimoyoshida. Board **cars 1–3 only** (the rest of the train may split off at Otsuki). Watch the **left** windows from Mitsutoge onward.
-- **11:14** Arrive Shimoyoshida, tap out.
-- **11:30** Walk up to **Chureito Pagoda** (15 min, then ~400 steps) → THE iconic Mt. Fuji shot (5-story pagoda with Fuji behind).
-- **12:45** Back down, local train Shimoyoshida → Kawaguchiko (~10 min, Suica).
-- **13:15** Lunch near the station: **hoto noodles**, the local specialty.
-- **14:30** Red Line sightseeing bus (Suica, every 15 min) to the **Sightseeing Boat** stop (~11 min): **lake cruise** (~20 min, weather permitting) and a **Lake Kawaguchiko** shore walk, with Fuji across the water.
-- **~15:56** Red Line on to **Oishi Park** (arrives ~16:12): Fuji across the lake at **sunset (~16:30)**.
-- **16:42** Red Line back to Kawaguchiko station (arrives ~17:09; the 16:57 bus is the last safe one).
-- **17:41** 🚆 **T3** Fuji Excursion 48 from Kawaguchiko, arriving Shinjuku 19:48.
-- **20:00** You're already in Shinjuku: dinner in **Omoide Yokocho** (yakitori alleys), then one round in **Golden Gai**. Home by ~23:30; DisneySea starts early tomorrow.
-- *Note: the **Mt. Fuji Panoramic Ropeway is closed Dec 7–18, 2026** for its annual inspection, so it's not in the plan.*
+🚆 **Day 3 transit:** [Hotel → Tokyo Station](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+Station+Ichibangai&travelmode=transit) · [Tokyo → Shinjuku West Exit](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Yodobashi+Camera+Shinjuku+West+Main+Store&travelmode=transit) · [🚶 Yodobashi → Samurai Museum](https://www.google.com/maps/dir/?api=1&origin=Yodobashi+Camera+Shinjuku+West+Main+Store&destination=Samurai+Museum+Tokyo+Shinjuku&travelmode=walking) · [🚶 Samurai Museum → Tsunahachi](https://www.google.com/maps/dir/?api=1&origin=Samurai+Museum+Tokyo+Shinjuku&destination=Tempura+Shinjuku+Tsunahachi&travelmode=walking) · [Shinjuku → Meiji Jingu](https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Station&destination=Meiji+Jingu&travelmode=transit) · [🚶 Meiji Jingu → Takeshita Street](https://www.google.com/maps/dir/?api=1&origin=Meiji+Jingu&destination=Takeshita+Street&travelmode=walking) · [🚶 Takeshita → Cat Street → Ichiran Shibuya](https://www.google.com/maps/dir/?api=1&origin=Takeshita+Street&destination=Ichiran+Shibuya&travelmode=walking) · [🚶 Ichiran → FLIPPER'S](https://www.google.com/maps/dir/?api=1&origin=Ichiran+Shibuya&destination=FLIPPER'S+Shibuya&travelmode=walking) · [🚶 FLIPPER'S → Karaoke-kan](https://www.google.com/maps/dir/?api=1&origin=FLIPPER'S+Shibuya&destination=Karaoke-kan+Shibuya&travelmode=walking) · [Shibuya → Omoide Yokocho](https://www.google.com/maps/dir/?api=1&origin=Shibuya+Station&destination=Omoide+Yokocho&travelmode=transit) · [Golden Gai → hotel](https://www.google.com/maps/dir/?api=1&origin=Shinjuku+Golden+Gai&destination=Akihabara+Washington+Hotel&travelmode=transit)
+
+- **~09:00** JR Yamanote or Keihin-Tohoku to **Tokyo Station** (4 min).
+- **09:15** 🍓 **Fruit sandwiches** at **Kyobashi Sembikiya** (Tokyo Station Ichibangai B1, North Street; out through the Yaesu underground central gate, turn left). The **morning plate** (08:30–11:00): 5 kinds of fruit sandwich, a fruit waffle and a drink. In a hurry? **Be! FRUITS SANDWICH** inside the JR gates (Gransta 1F, from 08:00) does a whole-strawberry sando to take away.
+- **~10:00** JR Chuo Rapid, Tokyo → Shinjuku (~15 min). *Buffer to 10:30.*
+- **10:30** 📷 **Cameras, Shinjuku West Exit:** **Yodobashi Camera** main store (new, 09:30–22:00) and **Kitamura** next door (used, 10:00–20:00); **Map Camera** (used, 6 floors) opens at 11:00. Bring passports. Since Nov 2026 tax-free is a refund: you pay the full price, then claim it through **JPrefund**; keep the receipt and the camera in your carry-on for Narita customs. *Buffer to 12:00.*
+- **12:10** ⚔️ **Samurai Museum Shinjuku** (Oriental Wave Building, 5-17-13 Shinjuku, by Hanazono Shrine; map apps also show a closed museum in Kabukicho, ignore it). English-guided tour, shuriken throwing, samurai armour photos, ~1 hour, ~¥3,000. Walk-ins OK. *Buffer to 13:40.*
+- **13:40** 🍤 **Lunch: Tempura Shinjuku Tsunahachi** (TRES Shinjuku 6F/B1F, 3-28-4 Shinjuku). Edo-style tempura since 1924: prawns, fish, vegetables. Lunch sets ~¥2,000–3,000 until 15:00; walk in or phone 03-5315-0320. *Buffer to 15:10.*
+- **15:10** JR Shinjuku → Harajuku (4 min).
+- **15:20** ⛩️ **Meiji Jingu**: forest walk, the giant torii, the sake-barrel wall, write an ema. **Gates close at 16:00.** *Buffer to 16:30.*
+- **16:30** 🍠 **Takeshita Street** + **Imo Pippi** (1-7-3 Jingumae, until 18:30): the 1 mm "silk thread" purple sweet potato Mont Blanc over ice cream (~¥1,300), takeaway.
+- **17:00** Walk down **Cat Street** to Shibuya (~15 min).
+- **17:15** 🎫 **Ichiran Shibuya** (B1F, 1-22-7 Jinnan): take a **numbered ticket** at the door and scan its QR to watch the line (recent evening waits 20 min to 1h40). You can leave, but **all four must be back at the door when the number is called**, or the latecomer is turned away.
+- **17:20** 🥞 **FLIPPER'S Shibuya** (1-15-5 Jinnan, 3 min away): soufflé pancakes. **Last order 18:00.** Share two or three plates: ramen is next.
+- **18:00** 🚦 Over the **Scramble Crossing** to 🎤 **Karaoke-kan Shibuya** (Udagawacho; the chain from *Lost in Translation*, though the film room has closed). ~¥1,300 each for an hour with a drink. Check the Ichiran QR every 20 min. If the line is still long, browse **MEGA Don Quijote** (24h) next door.
+- **~19:00** 🍜 **Dinner at Ichiran**: solo booths, fill in the sheet for richness, spice and noodle firmness, ~¥1,100–2,000. *Buffer to 20:15.*
+- **20:15** JR Shibuya → Shinjuku (7 min).
+- **20:25** 🏮 **Omoide Yokocho** (lantern-lit yakitori alleys; order chicken, some stalls serve beef offal), then one drink in **Golden Gai** (cover charge ~¥500–1,000, cash).
+- **21:15** JR Chuo/Sobu back to Akihabara (~20 min). **Hotel by 22:00**: DisneySea means leaving at 08:15.
+- *Backups: Ichiran calls early → karaoke after dinner, skip Shinjuku. Want a sushi class instead of tempura → Shibuya's hand-roll (temaki) class runs at 12:30, from ¥7,700 (drop the samurai stop).*
 
 ### Day 4 · Tue Dec 8 — 🎄 DisneySea, opening to close
 🗺️ **[Day 4 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Maihama+Station/Tokyo+DisneySea/Ichiran+Akihabara/Akihabara+Washington+Hotel)** — every stop in order.
@@ -165,40 +173,40 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - **~21:45** Back to Akihabara (~40 min). Late **Ichiran** in Akihabara if you're hungry, then pack: tomorrow is the 10:00 Nozomi.
 
 ### Day 5 · Wed Dec 9 — Tokyo → Kyoto
-🗺️ **[Day 5 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Tokyo+Station/Kyoto+Station/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo/Fushimi+Inari+Taisha/Pontocho+Alley/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo)** — every stop in order.
+🗺️ **[Day 5 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Tokyo+Station/Hotel+Granvia+Kyoto/Fushimi+Inari+Taisha/Pontocho+Alley/Hotel+Granvia+Kyoto)** — every stop in order.
 
-🚆 **Day 5 transit:** [Hotel → Tokyo Station](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Kyoto (Nozomi 251)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Kyoto+Station&travelmode=transit) · [🚕 Kyoto Station → Amanek](https://www.google.com/maps/dir/?api=1&origin=Kyoto+Station&destination=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&travelmode=driving) · [Amanek → Fushimi Inari](https://www.google.com/maps/dir/?api=1&origin=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&destination=Fushimi+Inari+Taisha&travelmode=transit) · [Fushimi Inari → Pontocho](https://www.google.com/maps/dir/?api=1&origin=Fushimi+Inari+Taisha&destination=Pontocho+Alley&travelmode=transit) · [🚶 Pontocho → Amanek](https://www.google.com/maps/dir/?api=1&origin=Pontocho+Alley&destination=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&travelmode=walking)
+🚆 **Day 5 transit:** [Hotel → Tokyo Station](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Kyoto (Nozomi 251)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Kyoto+Station&travelmode=transit) · [Hotel → Fushimi Inari](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Fushimi+Inari+Taisha&travelmode=transit) · [Fushimi Inari → Pontocho](https://www.google.com/maps/dir/?api=1&origin=Fushimi+Inari+Taisha&destination=Pontocho+Alley&travelmode=transit) · [Pontocho → hotel](https://www.google.com/maps/dir/?api=1&origin=Pontocho+Alley&destination=Hotel+Granvia+Kyoto&travelmode=transit)
 
 - Sleep in, doze on the train: this is recovery after DisneySea.
 - **09:15** Check out; JR Yamanote Line from Akihabara to Tokyo Station (4 min). Be at the Tokaido Shinkansen gates by **09:40**.
 - **10:00** 🚆 **T4** Nozomi 251 to Kyoto (2h15). Suitcases go in the space behind your last-row seats. Fuji shows on the **right (D/E side)** ~40 min out, around Shin-Fuji; swap window seats if it's clear.
-- **12:15** Kyoto Station → Amanek by **taxi** (~10–15 min; two taxis or a jumbo with the suitcases). City buses are packed and bad with big bags. Drop bags; check-in from 15:00.
+- **12:15** Walk straight into **Hotel Granvia Kyoto**: it is built into Kyoto Station, so no taxi and no buses with the suitcases. Drop bags at the front desk; check-in from 15:00.
 - **15:00** **Fushimi Inari** at dusk. **19:00** Pontocho + Kiyamachi.
 
 ### Day 6 · Thu Dec 10 — Kyoto
-🗺️ **[Day 6 map](https://www.google.com/maps/dir/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo/Arashiyama+Bamboo+Grove/Iwatayama+Monkey+Park/Nishiki+Market/Gekkeikan+Okura+Sake+Museum/Hanamikoji+Street+Gion/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo)** — every stop in order.
+🗺️ **[Day 6 map](https://www.google.com/maps/dir/Hotel+Granvia+Kyoto/Arashiyama+Bamboo+Grove/Iwatayama+Monkey+Park/Nishiki+Market/Gekkeikan+Okura+Sake+Museum/Hanamikoji+Street+Gion/Hotel+Granvia+Kyoto)** — every stop in order.
 
-🚆 **Day 6 transit:** [Amanek → Arashiyama](https://www.google.com/maps/dir/?api=1&origin=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&destination=Arashiyama+Bamboo+Grove&travelmode=transit) · [Arashiyama → Nishiki Market](https://www.google.com/maps/dir/?api=1&origin=Arashiyama+Bamboo+Grove&destination=Nishiki+Market&travelmode=transit) · [Nishiki → Fushimi sake](https://www.google.com/maps/dir/?api=1&origin=Nishiki+Market&destination=Gekkeikan+Okura+Sake+Museum&travelmode=transit) · [Fushimi → Gion](https://www.google.com/maps/dir/?api=1&origin=Gekkeikan+Okura+Sake+Museum&destination=Hanamikoji+Street+Gion&travelmode=transit) · [Gion → Amanek](https://www.google.com/maps/dir/?api=1&origin=Hanamikoji+Street+Gion&destination=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&travelmode=transit)
+🚆 **Day 6 transit:** [Hotel → Arashiyama](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Arashiyama+Bamboo+Grove&travelmode=transit) · [Arashiyama → Nishiki Market](https://www.google.com/maps/dir/?api=1&origin=Arashiyama+Bamboo+Grove&destination=Nishiki+Market&travelmode=transit) · [Nishiki → Fushimi sake](https://www.google.com/maps/dir/?api=1&origin=Nishiki+Market&destination=Gekkeikan+Okura+Sake+Museum&travelmode=transit) · [Fushimi → Gion](https://www.google.com/maps/dir/?api=1&origin=Gekkeikan+Okura+Sake+Museum&destination=Hanamikoji+Street+Gion&travelmode=transit) · [Gion → hotel](https://www.google.com/maps/dir/?api=1&origin=Hanamikoji+Street+Gion&destination=Hotel+Granvia+Kyoto&travelmode=transit)
 
 - **08:00** Arashiyama bamboo (early) + optional monkey park.
 - **11:30** Nishiki Market (lunch). **14:30** sake in Fushimi. **16:30** Gion at dusk.
 
 ### Day 7 · Fri Dec 11 — Nara → Osaka
-🗺️ **[Day 7 map](https://www.google.com/maps/dir/HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo/Kintetsu+Kyoto+Station/Kintetsu-Nara+Station/Nara+Park/Todai-ji/Kasuga+Taisha/Osaka+Namba+Station/Prince+Smart+Inn+Osaka+Yodoyabashi/Dotonbori)** — every stop in order.
+🗺️ **[Day 7 map](https://www.google.com/maps/dir/Hotel+Granvia+Kyoto/Kintetsu+Kyoto+Station/Kintetsu-Nara+Station/Nara+Park/Todai-ji/Kasuga+Taisha/Osaka+Namba+Station/Grand+Prince+Hotel+Osaka+Bay/Dotonbori)** — every stop in order.
 
-🚆 **Day 7 transit:** [🚕 Amanek → Kintetsu Kyoto](https://www.google.com/maps/dir/?api=1&origin=HOTEL+AMANEK+Kyoto+Kawaramachi+Gojo&destination=Kintetsu+Kyoto+Station&travelmode=driving) · [Kyoto → Nara (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu+Kyoto+Station&destination=Kintetsu-Nara+Station&travelmode=transit) · [🚶 Station → Todai-ji](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Todai-ji&travelmode=walking) · [🚶 Todai-ji → Kasuga Taisha](https://www.google.com/maps/dir/?api=1&origin=Todai-ji&destination=Kasuga+Taisha&travelmode=walking) · [🚶 Kasuga → Nara station](https://www.google.com/maps/dir/?api=1&origin=Kasuga+Taisha&destination=Kintetsu-Nara+Station&travelmode=walking) · [Nara → Osaka-Namba (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Osaka+Namba+Station&travelmode=transit) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Osaka+Namba+Station&destination=Prince+Smart+Inn+Osaka+Yodoyabashi&travelmode=transit) · [Hotel → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Prince+Smart+Inn+Osaka+Yodoyabashi&destination=Dotonbori&travelmode=transit)
+🚆 **Day 7 transit:** [🚶 Hotel → Kintetsu Kyoto](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Kintetsu+Kyoto+Station&travelmode=walking) · [Kyoto → Nara (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu+Kyoto+Station&destination=Kintetsu-Nara+Station&travelmode=transit) · [🚶 Station → Todai-ji](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Todai-ji&travelmode=walking) · [🚶 Todai-ji → Kasuga Taisha](https://www.google.com/maps/dir/?api=1&origin=Todai-ji&destination=Kasuga+Taisha&travelmode=walking) · [🚶 Kasuga → Nara station](https://www.google.com/maps/dir/?api=1&origin=Kasuga+Taisha&destination=Kintetsu-Nara+Station&travelmode=walking) · [Nara → Osaka-Namba (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Osaka+Namba+Station&travelmode=transit) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Osaka+Namba+Station&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit) · [Hotel → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Dotonbori&travelmode=transit)
 
 - **Luggage:** bring it along. Coin lockers at Kintetsu-Nara station if you want to walk the park hands-free (large ones fill up early).
-- **~08:15** Check out of Amanek; taxi to Kyoto Station (~10–15 min).
+- **~08:30** Check out of Granvia; walk to the Kintetsu platforms on the south side of the same station (~5 min).
 - **~08:45** 🚆 **T5** Kintetsu Kyoto → Kintetsu-Nara (~45 min).
 - **~09:45** **Nara** deer + Todai-ji + Kasuga Taisha. Lunch in Nara.
-- **~14:00** 🚆 **T6** Kintetsu-Nara → Osaka-Namba (~40 min), then Midosuji subway to Yodoyabashi (~6 min). Self check-in at Prince Smart Inn from 15:00.
-- Night: **Dotonbori** + Ura-Namba (Midosuji back to Namba).
+- **~14:00** 🚆 **T6** Kintetsu-Nara → Osaka-Namba (~40 min), then the Yotsubashi Line to Suminoekoen and the New Tram to Nakafuto, which connects to the hotel (~35 min total; a taxi from Namba is ~20 min if the bags are a pain). Check in at **Grand Prince Hotel Osaka Bay** from 15:00.
+- Night: **Dotonbori** + Ura-Namba (~30 min back in by New Tram and Yotsubashi Line). The hotel is out by the bay, so watch the last New Tram home (around midnight); after that it's a taxi from Namba.
 
 ### Day 8 · Sat Dec 12 — Osaka (the big night)
-🗺️ **[Day 8 map](https://www.google.com/maps/dir/Prince+Smart+Inn+Osaka+Yodoyabashi/Kuromon+Market/Osaka+Castle/Shinsekai+Osaka/Pokemon+Center+Osaka+DX/Dotonbori/Misono+Building+Namba/Prince+Smart+Inn+Osaka+Yodoyabashi)** — every stop in order.
+🗺️ **[Day 8 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Kuromon+Market/Osaka+Castle/Shinsekai+Osaka/Pokemon+Center+Osaka+DX/Dotonbori/Misono+Building+Namba/Grand+Prince+Hotel+Osaka+Bay)** — every stop in order.
 
-🚆 **Day 8 transit:** [Hotel → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Prince+Smart+Inn+Osaka+Yodoyabashi&destination=Kuromon+Market&travelmode=transit) · [Kuromon → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Osaka+Castle&travelmode=transit) · [Castle → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Shinsekai+Osaka&travelmode=transit) · [Shinsekai → Pokémon Center DX](https://www.google.com/maps/dir/?api=1&origin=Shinsekai+Osaka&destination=Pokemon+Center+Osaka+DX&travelmode=transit) · [🚶 Pokémon Center → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Pokemon+Center+Osaka+DX&destination=Dotonbori&travelmode=walking) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Misono+Building+Namba&destination=Prince+Smart+Inn+Osaka+Yodoyabashi&travelmode=transit)
+🚆 **Day 8 transit:** [Hotel → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Kuromon+Market&travelmode=transit) · [Kuromon → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Osaka+Castle&travelmode=transit) · [Castle → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Shinsekai+Osaka&travelmode=transit) · [Shinsekai → Pokémon Center DX](https://www.google.com/maps/dir/?api=1&origin=Shinsekai+Osaka&destination=Pokemon+Center+Osaka+DX&travelmode=transit) · [🚶 Pokémon Center → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Pokemon+Center+Osaka+DX&destination=Dotonbori&travelmode=walking) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Misono+Building+Namba&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit)
 
 - Kuromon Market, Osaka Castle, Shinsekai kushikatsu.
 - **Pokémon Center Osaka DX** (Daimaru Shinsaibashi, a few minutes' walk from Dotonbori), walk-in. This is the Pokémon stop that replaced Mega Tokyo; the Pokémon Café is next door if a cancellation comes up.
@@ -207,11 +215,11 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - *Big-park option: swap today for Universal Studios + Super Nintendo World (book Express Pass + timed entry ahead).*
 
 ### Day 9 · Sun Dec 13 — Osaka → Hakone · art, then Lake Ashi
-🗺️ **[Day 9 map](https://www.google.com/maps/dir/Prince+Smart+Inn+Osaka+Yodoyabashi/Shin-Osaka+Station/Odawara+Station/Hakone-Yumoto+Station/Hakone+Open-Air+Museum/Gora+Station/The+Prince+Hakone+Lake+Ashinoko)** — every stop in order.
+🗺️ **[Day 9 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Shin-Osaka+Station/Odawara+Station/Hakone-Yumoto+Station/Hakone+Open-Air+Museum/Gora+Station/The+Prince+Hakone+Lake+Ashinoko)** — every stop in order.
 
-🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Prince+Smart+Inn+Osaka+Yodoyabashi&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [Odawara → Hakone-Yumoto](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Hakone-Yumoto+Station&travelmode=transit) · [Hakone-Yumoto → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=Hakone-Yumoto+Station&destination=Hakone+Open-Air+Museum&travelmode=transit) · [🚕 Gora → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
+🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [Odawara → Hakone-Yumoto](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Hakone-Yumoto+Station&travelmode=transit) · [Hakone-Yumoto → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=Hakone-Yumoto+Station&destination=Hakone+Open-Air+Museum&travelmode=transit) · [🚕 Gora → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
 
-- **07:40** Check out; Midosuji Line from Yodoyabashi straight to Shin-Osaka (~15 min). Leave time to cross to the Shinkansen gates with the suitcases.
+- **07:15** Check out (leave by 07:30 at the latest). New Tram from Nakafuto to Cosmosquare, Chuo Line to Hommachi, Midosuji Line to Shin-Osaka (~45 min). Or two taxis (~30 min) if you're dragging after Saturday night. Leave time to cross to the Shinkansen gates with the suitcases.
 - **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. Suitcases go behind your last-row seats. Fuji shows on the **left (D/E side)** around Shin-Fuji, ~10:00. Sleep off last night.
 - **10:45** Buy the **Hakone Free Pass from Odawara** (2-day) at the station. 🚆 **T8** Hakone Tozan Line to **Hakone-Yumoto** (~15 min).
 - **~11:15** At Hakone-Yumoto, drop the big bags at the **[Hakone Luggage Transport Service](https://www.hakonenavi.jp/hakone-luggage-transport-service/en/)** counter in the station (**by 12:00**). They deliver them to The Prince Hakone after 15:00. ~¥2,500 per large bag (up to 200 cm / 30 kg); you can book online the same morning. Then continue up to **Chokoku-no-mori** with day bags (~45 min).
@@ -256,11 +264,12 @@ The Prince Hakone **won't hold bags after checkout or book taxis**, so the suitc
 
 ---
 
-## 🗻 Mt. Fuji — THREE different views
+## 🗻 Mt. Fuji — where to still catch it
 
-1. **Kawaguchiko + Chureito Pagoda (Dec 7)** — THE up-close Fuji day. The iconic postcard shot, lake reflections, traditional village backdrop. This is your main Fuji experience.
-2. **Hakone (Dec 14 morning)** — Fuji from across Lake Ashi and the Owakudani ropeway, straight from the ryokan. Different perspective, equally stunning.
-3. **The Shinkansen (Dec 9)** — Tokyo → Kyoto, on the right (D/E side), ~40 min out. Quick glimpse if it's clear.
+The Kawaguchiko day (Dec 7) was cancelled: Fuji was hidden in cloud all day.
+1. **Hakone (Dec 13 evening and Dec 14 morning)** — Fuji from across Lake Ashi, from the pirate ship and the Owakudani ropeway. Now the main Fuji chance.
+2. **The Shinkansen (Dec 9)** — Tokyo → Kyoto, on the right (D/E side), ~40 min out. Quick glimpse if it's clear.
+3. **The Shinkansen (Dec 13)** — Shin-Osaka → Odawara, on the left (D/E side), around Shin-Fuji ~10:00.
 
 December has the best Fuji visibility of the year. Clear mornings are peak.
 
@@ -271,8 +280,8 @@ December has the best Fuji visibility of the year. Clear mornings are peak.
 **Booked on Stages** (confirmations filed there). Two rooms where noted; Hakone is one room for four each night.
 
 - **Tokyo, Dec 5 to 9 · booked:** **Akihabara Washington Hotel** — 2 Double rooms (non-smoking), 4 adults. 1-8-3 Sakumacho, Kanda, Chiyoda-ku. Check-in after 14:00, check-out before 11:00 Dec 9. Pay at the hotel at check-in. Doubles mean pairs share a bed. Akihabara is 2 stops from Ueno (Skyliner), ~4 min to Tokyo Station (Dec 9 Shinkansen).
-- **Kyoto, Dec 9 to 11 · booked:** **HOTEL AMANEK Kyoto Kawaramachi Gojo** — 2 rooms, 4 adults. Check-in from 15:00 Dec 9, check-out 11:00 Dec 11. Near Keihan Kiyomizu-Gojo / Kawaramachi-Gojo.
-- **Osaka, Dec 11 to 13 · booked:** **Prince Smart Inn Osaka Yodoyabashi** — 2 double rooms, 4 adults. Address: 4-2-7 Koraibashi, Chuo-ku. Free WiFi, all rooms non-smoking, no parking. Self check-in by machine after 15:00, check-out before 11:00. Free breakfast (onigiri, miso soup, a drink) 07:00–10:00 in the B1F Smart Lounge. Luggage lockers on site.
+- **Kyoto, Dec 9 to 11 · booked:** **Hotel Granvia Kyoto** — all four. Built into Kyoto Station (JR, Kintetsu and the subway all under one roof). Check-in from 15:00 Dec 9, check-out by 12:00 Dec 11. Arashiyama is ~15 min on the JR Sagano Line and Fushimi Inari ~5 min on the JR Nara Line.
+- **Osaka, Dec 11 to 13 · booked:** **Grand Prince Hotel Osaka Bay** — all four. In Nanko-Kita by Osaka Bay, connected to Nakafuto station on the New Tram. ~30–35 min to Namba / Dotonbori, ~45 min to Shin-Osaka. Check-in from 15:00 Dec 11, check-out by 12:00 Dec 13 (we leave ~07:15 for the 08:19 Hikari).
 - **Hakone night 1, Dec 13 to 14 · booked:** **The Prince Hakone Lake Ashinoko** — 1 Superior Twin Room for 4 (non-smoking). Lake Ashi shore. Bath tax ¥150 pp/night at the hotel.
 - **Hakone night 2, Dec 14 to 15 · booked:** **Yunohana Prince Hotel** (Hakone Yunohana Prince Hotel) — 1 Japanese-style room for 4 (non-smoking). In Ashinoyu, ~20 min by bus from Moto-Hakone; free pickup from the Ashi-no-yu bus stop (call 0460-83-5112). Dinner guests must check in before 18:00. Hotel shuttles to and from Odawara run at fixed times (14:00 up, 10:45 down) and don't fit this trip.
 
@@ -293,7 +302,7 @@ The trip ends in Hakone. No Tokyo hotel on Dec 14–15; fly out from Narita the 
 
 ## 🎒 Pack for December
 
-Real jacket + gloves + hat (Fuji and Hakone drop to ~0°C at night), layers for the cities, a compact umbrella (konbini sell them for ~¥500), kairo heat packs, comfy shoes that cope with wet pavement (20k+ steps daily), slip-ons (ryokan/temples), portable battery (carry-on only), roll-up pants (teamLab), passport for tax-free, a small bag for trash.
+Real jacket + gloves + hat (Hakone drops to ~0°C at night), layers for the cities, a compact umbrella (konbini sell them for ~¥500), kairo heat packs, comfy shoes that cope with wet pavement (20k+ steps daily), slip-ons (ryokan/temples), portable battery (carry-on only), roll-up pants (teamLab), passport for tax-free, a small bag for trash.
 
 ---
 
@@ -305,7 +314,7 @@ Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan
 |-----|-------|--------|
 | Sat Dec 5 | Tokyo | Mostly dry, overcast later · ~17°C / 12°C |
 | Sun Dec 6 | Tokyo | Mixed, 25–60% chance of rain · ~15°C / 11°C. Harry Potter and teamLab are indoors; the karts are outdoors |
-| Mon Dec 7 | Fuji | **Wettest day so far, ~75% rain**. Kawaguchiko ~8°C by day, near 0°C after dark. Fuji may hide: check the forecast and Fuji webcams on Dec 3–4 |
+| Mon Dec 7 | Tokyo | Drizzle early, then cloudy · ~12–15°C. Fuji was hidden on the webcams all morning, so the Fuji trip was cancelled |
 | Tue Dec 8 | DisneySea | Rain likely in the morning, clearing later · ~14°C / 10°C |
 | Wed Dec 9 | Kyoto | Showers possible · ~16°C / 11°C |
 | Thu Dec 10 | Kyoto | Cloudy, maybe afternoon rain · ~12–16°C / 6–10°C |
@@ -315,6 +324,6 @@ Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan
 
 ---
 
-**Fixed points:** the flights (NRT arrivals/departures), Mt. Fuji Dec 7, DisneySea Dec 8 (booked), Hakone Dec 13 to 15 (hotels booked on Stages). Everything else can flex.
+**Fixed points:** the flights (NRT arrivals/departures), DisneySea Dec 8 (booked), Hakone Dec 13 to 15 (hotels booked on Stages). Everything else can flex.
 
 Have fun. 🎌

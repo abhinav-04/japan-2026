@@ -49,7 +49,7 @@ Relaxed yet adventurous. Pokémon, Harry Potter, a full day at DisneySea, go-kar
 
 **Big suitcases on the Shinkansen:** all three Shinkansen rides (Dec 9, 13, 15) are booked in **"Seat with Oversized Baggage Area"** rows: the last row of a car, with space behind it for the suitcases. Put the bags there, not in the aisle.
 
-**Pokémon Café:** Osaka (Dec 11–12) is **full**; check [Osaka](https://osaka.pokemon-cafe.jp/) for cancellations every day or two (booking stays open until 08:00 JST on the day). **Tokyo** (Nihonbashi, Sun Dec 6): ✅ **booked for 11:10**, table for 4. Be there by 10:55; the 90-minute limit makes it lunch, with Pokémon Center DX on the same floor.
+**Pokémon:** done in Tokyo (✅ Pokémon Café + Pokémon Center DX in Nihonbashi on Dec 6, Pokémon Center Shibuya on Dec 5), so Osaka has no Pokémon stop.
 
 Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
@@ -65,7 +65,8 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
     - **Hakone, Dec 13–14:** use the **Hakone Free Pass** on the Tozan train, buses, pirate ship and ropeway. Suica doesn't work on the pirate ship or ropeway.
     - **Skyliner, Dec 5:** the reserved seat needs a Skyliner ticket (e-ticket exchanged at Narita, or bought at the counter). Suica alone only gets you the slower Access Express.
     - **Taxis:** card or cash (many take Suica too, but don't count on it).
-- Email Yunohana (`yunohana@princehotels.co.jp`): hold our bags from ~09:00 on Dec 14, a **jumbo taxi from The Prince Hakone at 08:30 on Dec 14**, a **taxi at 07:45 on Dec 15** to Odawara Station, and dinner on Dec 14. (The Prince Hakone said no to holding bags, taxis and dinner.)
+- Email Yunohana (`yunohana@princehotels.co.jp`): hold our bags from ~09:00 on Dec 14, a **jumbo taxi from The Prince Hakone at 08:30 on Dec 14**, a **taxi at 07:45 on Dec 15** to Odawara Station, and dinner on Dec 14. (The Prince Hakone said no to holding bags after checkout, taxis and dinner.)
+- Ask The Prince Hakone (`spw-hakone@seibugroup.jp`, +81-460-83-1111) to **hold our suitcases from ~11:45 on Dec 13**, before the 15:00 check-in. We're not using the Hakone luggage service.
 
 ---
 
@@ -77,7 +78,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 - 🟦 **QR code** (T4, T7, T9: the Shinkansen bullet trains). **SmartEX** is just the website we booked them on, **not a card**. Each of us gets our own **QR code**: Vansh opens SmartEX → My Trips → Details and sends everyone theirs (screenshot it, and print a backup). At the Shinkansen gate, hold your QR code over the reader. The QR is the whole ticket, fare and seat, so **no Suica for the bullet train itself**.
 - 🟩 **Tap Suica, seat already reserved** (T10: the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
 - ⬜ **Tap Suica, no booking** (T5, T6, and every local train, subway and bus). Tap in, tap out.
-- 🟨 **A paper pass or ticket** (T8: the **Hakone Free Pass**, bought at Odawara on Dec 13; T1: the **Skyliner ticket**, not booked yet).
+- 🟨 **A paper pass or ticket** (the **Hakone Free Pass**, bought at Odawara on Dec 13, for the Hakone buses, pirate ship and ropeway; T1: the **Skyliner ticket**, not booked yet).
 
 **Switching between a local train and the Shinkansen inside a station** (Tokyo Station on Dec 9 and Dec 15): the transfer gate wants **both at once**. Hold the QR on the reader **and** tap Suica; Suica pays for the local train.
 
@@ -88,9 +89,9 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 | ~~**T3**~~ | Mon Dec 7 | ~~Fuji Excursion 48~~ | Kawaguchiko → Shinjuku | 17:41 → 19:48 | ❌ Cancelled | — | — | — |
 | **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together) | ~¥160, only for Akihabara → Tokyo | All 4 in one oversized-baggage last row, both sides of the aisle |
 | **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | No booking needed | ⬜ Tap Suica | ~¥760 | — |
-| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥400 subway and New Tram to the hotelyabashi | — |
-| **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ | 🟦 QR code | ~¥240, only for the subway to Shin-Osaka | All 4 in one oversized-baggage last row |
-| **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto → Chokoku-no-mori | ~10:50 → ~12:00 (with the luggage drop at Hakone-Yumoto) | Buy the pass at Odawara | 🟨 Hakone Free Pass | ¥0 | — |
+| **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥400 subway and New Tram to the hotel | — |
+| **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ | 🟦 QR code | ~¥500, only for the New Tram + subway to Shin-Osaka | All 4 in one oversized-baggage last row |
+| ~~**T8**~~ | Sun Dec 13 | ~~Hakone Tozan Line~~ | Odawara → Hakone | — | Not needed | 🚕 Taxi from Odawara with the bags instead (see Day 9) | — | — |
 | **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together, for the N'EX) | ¥0 | All 4 in one oversized-baggage last row |
 | **T10** | Tue Dec 15 | **Narita Express 15** | Tokyo → Narita Airport T2·3 | **10:03 → 10:54** | ✅ | 🟩 Tap Suica | **~¥1,400** | 4 together, next to the luggage racks |
 
@@ -125,7 +126,7 @@ Each day has two kinds of Google Maps link:
 
 🚆 **Day 2 transit:** [Hotel → Asakusa](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Kaminarimon+Asakusa&travelmode=transit) · [Asakusa → Pokémon Café](https://www.google.com/maps/dir/?api=1&origin=Senso-ji&destination=Pokemon+Cafe+Tokyo+Nihonbashi&travelmode=transit) · [Café → Harry Potter](https://www.google.com/maps/dir/?api=1&origin=Pokemon+Cafe+Tokyo+Nihonbashi&destination=Warner+Bros.+Studio+Tour+Tokyo+-+The+Making+of+Harry+Potter&travelmode=transit) · [Harry Potter → karts](https://www.google.com/maps/dir/?api=1&origin=Warner+Bros.+Studio+Tour+Tokyo+-+The+Making+of+Harry+Potter&destination=City+Circuit+Tokyo+Bay&travelmode=transit) · [🚶 Karts → Gundam](https://www.google.com/maps/dir/?api=1&origin=City+Circuit+Tokyo+Bay&destination=DiverCity+Tokyo+Plaza&travelmode=walking) · [DiverCity → teamLab](https://www.google.com/maps/dir/?api=1&origin=DiverCity+Tokyo+Plaza&destination=teamLab+Planets+TOKYO&travelmode=transit) · [teamLab → hotel](https://www.google.com/maps/dir/?api=1&origin=teamLab+Planets+TOKYO&destination=Akihabara+Washington+Hotel&travelmode=transit)
 
-A long one: Harry Potter moved here from Tuesday to free that day for DisneySea. Pokémon Center Mega is out (Pokémon Center DX next to the café, Pokémon Center Shibuya on Dec 5 and Pokémon Center Osaka DX cover it). On Sundays, Harry Potter, the karts and teamLab all stay open late.
+A long one: Harry Potter moved here from Tuesday to free that day for DisneySea. Pokémon Center Mega is out (Pokémon Center DX next to the café and Pokémon Center Shibuya on Dec 5 cover it). On Sundays, Harry Potter, the karts and teamLab all stay open late.
 - **08:30** **Asakusa** while it's quiet: Senso-ji, then Nakamise street as the shops open. Breakfast: **the viral sandwiches** (a fruit sando + a konbini tamago sando). Tsukuba Express from Akihabara, 5 min.
 - **~10:30** Toei Asakusa Line to Nihombashi (~10 min).
 - **10:55** Meet at the **Pokémon Café** (Nihonbashi Takashimaya). ✅ **Booked for 11:10**, table for 4, 90-minute limit: this is lunch. Then **Pokémon Center DX** on the same floor.
@@ -204,26 +205,27 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - Night: **Dotonbori** + Ura-Namba (~30 min back in by New Tram and Yotsubashi Line). The hotel is out by the bay, so watch the last New Tram home (around midnight); after that it's a taxi from Namba.
 
 ### Day 8 · Sat Dec 12 — Osaka (the big night)
-🗺️ **[Day 8 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Kuromon+Market/Osaka+Castle/Shinsekai+Osaka/Pokemon+Center+Osaka+DX/Dotonbori/Misono+Building+Namba/Grand+Prince+Hotel+Osaka+Bay)** — every stop in order.
+🗺️ **[Day 8 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Kuromon+Market/Osaka+Castle/Shinsekai+Osaka/Dotonbori/Misono+Building+Namba/Grand+Prince+Hotel+Osaka+Bay)** — every stop in order.
 
-🚆 **Day 8 transit:** [Hotel → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Kuromon+Market&travelmode=transit) · [Kuromon → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Osaka+Castle&travelmode=transit) · [Castle → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Shinsekai+Osaka&travelmode=transit) · [Shinsekai → Pokémon Center DX](https://www.google.com/maps/dir/?api=1&origin=Shinsekai+Osaka&destination=Pokemon+Center+Osaka+DX&travelmode=transit) · [🚶 Pokémon Center → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Pokemon+Center+Osaka+DX&destination=Dotonbori&travelmode=walking) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Misono+Building+Namba&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit)
+🚆 **Day 8 transit:** [Hotel → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Kuromon+Market&travelmode=transit) · [Kuromon → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Osaka+Castle&travelmode=transit) · [Castle → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Shinsekai+Osaka&travelmode=transit) · [Shinsekai → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Shinsekai+Osaka&destination=Dotonbori&travelmode=transit) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Misono+Building+Namba&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit)
 
 - Kuromon Market, Osaka Castle, Shinsekai kushikatsu.
-- **Pokémon Center Osaka DX** (Daimaru Shinsaibashi, a few minutes' walk from Dotonbori), walk-in. This is the Pokémon stop that replaced Mega Tokyo; the Pokémon Café is next door if a cancellation comes up.
 - **Saturday night, go all in:** Ura-Namba, Misonobiru, karaoke nomihodai, Kinryu Ramen.
 - Before bed: pack a day bag for Hakone. You carry all the luggage to the airport (Hakone → Narita), and the Dec 13 and Dec 14 steps below handle the big bags.
 - *Big-park option: swap today for Universal Studios + Super Nintendo World (book Express Pass + timed entry ahead).*
 
 ### Day 9 · Sun Dec 13 — Osaka → Hakone · art, then Lake Ashi
-🗺️ **[Day 9 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Shin-Osaka+Station/Odawara+Station/Hakone-Yumoto+Station/Hakone+Open-Air+Museum/Gora+Station/The+Prince+Hakone+Lake+Ashinoko)** — every stop in order.
+🗺️ **[Day 9 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Shin-Osaka+Station/Odawara+Station/The+Prince+Hakone+Lake+Ashinoko/Hakone+Open-Air+Museum/Gora+Station/The+Prince+Hakone+Lake+Ashinoko)** — every stop in order.
 
-🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [Odawara → Hakone-Yumoto](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Hakone-Yumoto+Station&travelmode=transit) · [Hakone-Yumoto → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=Hakone-Yumoto+Station&destination=Hakone+Open-Air+Museum&travelmode=transit) · [🚕 Gora → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
+🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [🚕 Odawara → The Prince Hakone, with the bags](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving) · [🚕 The Prince Hakone → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Hakone+Open-Air+Museum&travelmode=driving) · [🚕 Gora → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
 
 - **07:15** Check out (leave by 07:30 at the latest). New Tram from Nakafuto to Cosmosquare, Chuo Line to Hommachi, Midosuji Line to Shin-Osaka (~45 min). Or two taxis (~30 min) if you're dragging after Saturday night. Leave time to cross to the Shinkansen gates with the suitcases.
 - **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. Suitcases go behind your last-row seats. Fuji shows on the **left (D/E side)** around Shin-Fuji, ~10:00. Sleep off last night.
-- **10:45** Buy the **Hakone Free Pass from Odawara** (2-day) at the station. 🚆 **T8** Hakone Tozan Line to **Hakone-Yumoto** (~15 min).
-- **~11:15** At Hakone-Yumoto, drop the big bags at the **[Hakone Luggage Transport Service](https://www.hakonenavi.jp/hakone-luggage-transport-service/en/)** counter in the station (**by 12:00**). They deliver them to The Prince Hakone after 15:00. ~¥2,500 per large bag (up to 200 cm / 30 kg); you can book online the same morning. Then continue up to **Chokoku-no-mori** with day bags (~45 min).
-- **~12:00** **Hakone Open-Air Museum**: sculpture on the hillside, the Picasso pavilion, a hot-spring footbath. Lunch in Gora.
+- **10:45** Buy the **Hakone Free Pass from Odawara** (2-day) at the station; tomorrow's bus, pirate ship and ropeway run on it.
+- **~10:50** 🚕 **Taxi from Odawara Station straight to The Prince Hakone, bags and all** (~50 min). Four people plus four big suitcases need a **jumbo taxi or two regular cars** from the station taxi rank (or book Hakone Tozan Taxi's 9-seat jumbo ahead, 0465-22-1311), roughly ¥11,000–13,000 per car. No luggage service, and no hauling suitcases onto the crowded Tozan train.
+- **~11:45** Leave the suitcases at **The Prince Hakone front desk** until the 15:00 check-in. **Call or email them first to confirm** (+81-460-83-1111, `spw-hakone@seibugroup.jp`): they refused to hold bags *after* checkout on Dec 14, so don't assume it for check-in day either. Then a taxi to the **Open-Air Museum** (~25 min; four of you fit in one car without the bags).
+- **~12:15** **Hakone Open-Air Museum**: sculpture on the hillside, the Picasso pavilion, a hot-spring footbath. Lunch in Gora.
+- *If The Prince Hakone won't take the bags early:* skip the museum today. Spend the early afternoon around the hotel at Hakone-en and Moto-Hakone (lunch, the lakeside, Hakone Shrine) until the 15:00 check-in.
 - **~15:00** Down to the lake: taxi from Gora to The Prince Hakone (~20–25 min, split four ways) or Hakone Tozan bus to Moto-Hakone, then the hotel's free loop bus.
 - **15:30** Check in **The Prince Hakone Lake Ashinoko** (booked on Stages). Change into the yukata; ask the desk for the onsen hours.
 - **~16:00** ♨️ **First soak** as the light goes over Lake Ashi (sunset ~16:30).

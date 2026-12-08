@@ -291,23 +291,6 @@ The trip ends in Hakone. No Tokyo hotel on Dec 14–15; fly out from Narita the 
 
 ---
 
-## 💡 Things Nobody Tells You
-
-- No tipping, ever.
-- *Otoshi* (izakaya seat charge, ~¥300 to 500 pp) is normal, not a scam. Street touts in Kabukicho/Roppongi are: only go to bars you picked.
-- *Nomihodai* = all-you-can-drink flat fee, great value for four.
-- Last trains ~00:30. Escalators: stand LEFT in Tokyo, RIGHT in Osaka.
-- 7-Eleven ATMs take foreign cards. Carry ¥10k to 15k; best bars are cash-only.
-- Sunset is ~4:30 PM in December.
-
----
-
-## 🎒 Pack for December
-
-Real jacket + gloves + hat (Hakone drops to ~0°C at night), layers for the cities, a compact umbrella (konbini sell them for ~¥500), kairo heat packs, comfy shoes that cope with wet pavement (20k+ steps daily), slip-ons (ryokan/temples), portable battery (carry-on only), roll-up pants (teamLab), passport for tax-free, a small bag for trash.
-
----
-
 ## 🌤️ Expected weather
 
 Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan's weather agency expects early-to-mid December **warmer than normal** across Tokyo, Kyoto and Osaka, with more rain than usual on the Pacific side.

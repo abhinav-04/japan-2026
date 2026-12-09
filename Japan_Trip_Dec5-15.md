@@ -174,23 +174,34 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - **~21:45** Back to Akihabara (~40 min). Late **Ichiran** in Akihabara if you're hungry, then pack: tomorrow is the 10:00 Nozomi.
 
 ### Day 5 · Wed Dec 9 — Tokyo → Kyoto
-🗺️ **[Day 5 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Tokyo+Station/Hotel+Granvia+Kyoto/Fushimi+Inari+Taisha/Pontocho+Alley/Hotel+Granvia+Kyoto)** — every stop in order.
+🗺️ **[Day 5 map](https://www.google.com/maps/dir/Akihabara+Washington+Hotel/Tokyo+Station/Hotel+Granvia+Kyoto/Pontocho+Alley/Hotel+Granvia+Kyoto)** — every stop in order.
 
-🚆 **Day 5 transit:** [Hotel → Tokyo Station](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Kyoto (Nozomi 251)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Kyoto+Station&travelmode=transit) · [Hotel → Fushimi Inari](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Fushimi+Inari+Taisha&travelmode=transit) · [Fushimi Inari → Pontocho](https://www.google.com/maps/dir/?api=1&origin=Fushimi+Inari+Taisha&destination=Pontocho+Alley&travelmode=transit) · [Pontocho → hotel](https://www.google.com/maps/dir/?api=1&origin=Pontocho+Alley&destination=Hotel+Granvia+Kyoto&travelmode=transit)
+🚆 **Day 5 transit:** [Hotel → Tokyo Station](https://www.google.com/maps/dir/?api=1&origin=Akihabara+Washington+Hotel&destination=Tokyo+Station&travelmode=transit) · [Tokyo → Kyoto (Nozomi 251)](https://www.google.com/maps/dir/?api=1&origin=Tokyo+Station&destination=Kyoto+Station&travelmode=transit) · [Hotel → Pontocho](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Pontocho+Alley&travelmode=transit) · [Pontocho → hotel](https://www.google.com/maps/dir/?api=1&origin=Pontocho+Alley&destination=Hotel+Granvia+Kyoto&travelmode=transit)
 
 - Sleep in, doze on the train: this is recovery after DisneySea.
 - **09:15** Check out; JR Yamanote Line from Akihabara to Tokyo Station (4 min). Be at the Tokaido Shinkansen gates by **09:40**.
 - **10:00** 🚆 **T4** Nozomi 251 to Kyoto (2h15). Suitcases go in the space behind your last-row seats. Fuji shows on the **right (D/E side)** ~40 min out, around Shin-Fuji; swap window seats if it's clear.
 - **12:15** Walk straight into **Hotel Granvia Kyoto**: it is built into Kyoto Station, so no taxi and no buses with the suitcases. Drop bags at the front desk; check-in from 15:00.
-- **15:00** **Fushimi Inari** at dusk. **19:00** Pontocho + Kiyamachi.
+- **15:00** Check in and rest (Fushimi Inari moved to sunrise on Dec 10). **19:00** Pontocho + Kiyamachi. Early night: tomorrow starts at 05:40.
 
-### Day 6 · Thu Dec 10 — Kyoto
-🗺️ **[Day 6 map](https://www.google.com/maps/dir/Hotel+Granvia+Kyoto/Arashiyama+Bamboo+Grove/Iwatayama+Monkey+Park/Nishiki+Market/Gekkeikan+Okura+Sake+Museum/Hanamikoji+Street+Gion/Hotel+Granvia+Kyoto)** — every stop in order.
+### Day 6 · Thu Dec 10 — Kyoto · Fushimi Inari before dawn, Arashiyama, sake, Gion
+🗺️ **[Day 6 map](https://www.google.com/maps/dir/Hotel+Granvia+Kyoto/Fushimi+Inari+Taisha/Arashiyama+Bamboo+Grove/Iwatayama+Monkey+Park/Nishiki+Market/Hotel+Granvia+Kyoto/Gekkeikan+Okura+Sake+Museum/Hanamikoji+Street+Gion/Hotel+Granvia+Kyoto)** — every stop in order.
 
-🚆 **Day 6 transit:** [Hotel → Arashiyama](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Arashiyama+Bamboo+Grove&travelmode=transit) · [Arashiyama → Nishiki Market](https://www.google.com/maps/dir/?api=1&origin=Arashiyama+Bamboo+Grove&destination=Nishiki+Market&travelmode=transit) · [Nishiki → Fushimi sake](https://www.google.com/maps/dir/?api=1&origin=Nishiki+Market&destination=Gekkeikan+Okura+Sake+Museum&travelmode=transit) · [Fushimi → Gion](https://www.google.com/maps/dir/?api=1&origin=Gekkeikan+Okura+Sake+Museum&destination=Hanamikoji+Street+Gion&travelmode=transit) · [Gion → hotel](https://www.google.com/maps/dir/?api=1&origin=Hanamikoji+Street+Gion&destination=Hotel+Granvia+Kyoto&travelmode=transit)
+🚆 **Day 6 transit:** [Hotel → Fushimi Inari](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Fushimi+Inari+Taisha&travelmode=transit) · [Fushimi Inari → Arashiyama](https://www.google.com/maps/dir/?api=1&origin=Fushimi+Inari+Taisha&destination=Arashiyama+Bamboo+Grove&travelmode=transit) · [🚶 Bamboo → Monkey Park](https://www.google.com/maps/dir/?api=1&origin=Arashiyama+Bamboo+Grove&destination=Iwatayama+Monkey+Park&travelmode=walking) · [Arashiyama → Nishiki Market](https://www.google.com/maps/dir/?api=1&origin=Iwatayama+Monkey+Park&destination=Nishiki+Market&travelmode=transit) · [Nishiki → hotel](https://www.google.com/maps/dir/?api=1&origin=Nishiki+Market&destination=Hotel+Granvia+Kyoto&travelmode=transit) · [Hotel → Fushimi sake](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Gekkeikan+Okura+Sake+Museum&travelmode=transit) · [Fushimi → Gion](https://www.google.com/maps/dir/?api=1&origin=Gekkeikan+Okura+Sake+Museum&destination=Hanamikoji+Street+Gion&travelmode=transit) · [Gion → hotel](https://www.google.com/maps/dir/?api=1&origin=Hanamikoji+Street+Gion&destination=Hotel+Granvia+Kyoto&travelmode=transit)
 
-- **08:00** Arashiyama bamboo (early) + optional monkey park.
-- **11:30** Nishiki Market (lunch). **14:30** sake in Fushimi. **16:30** Gion at dusk.
+- **05:40** Down from the room to the JR Nara Line platforms inside Kyoto Station. **05:51** train → **Inari** 05:56 (the 05:33 also works). The station is at the shrine's front gate.
+- **06:00–07:30** ⛩️ **Fushimi Inari**: the torii tunnels lit by lanterns in the dark, almost empty. Climb to the **Yotsutsuji** viewpoint (~40 min up) for sunrise over Kyoto at **~06:55**, then back down by 07:30. It's ~5°C before dawn: gloves, a phone torch for the unlit stretches, an umbrella if it's drizzling.
+- **~07:40** JR Inari → Kyoto (5 min), grab breakfast in the station (konbini or bakery), then the **JR Sagano Line** to **Saga-Arashiyama** (~15 min, every ~15 min).
+- **~08:30** 🎋 **Arashiyama bamboo grove** while it's still quiet (10 min walk from the station). Optional: **Tenryu-ji** garden (opens 08:30, ~¥500), whose north gate opens onto the grove.
+- **~09:30** 🐒 **Iwatayama Monkey Park** (optional): cross the Togetsukyo bridge; 20-min climb to ~120 macaques and a view over the city. Open 09:00–16:00, **¥800 cash only**. About an hour up and back.
+- **~10:45** Coffee and snacks by the bridge and on the main street.
+- **~11:30** Hankyu from Arashiyama via Katsura to **Kyoto-kawaramachi** (~25 min).
+- **12:00** 🍢 **Nishiki Market** lunch: grazing stall to stall.
+- **13:15** *Optional nap:* subway from Shijo to Kyoto Station (5 min) and an hour at the hotel. You've been up since 05:30.
+- **14:30** 🍶 **Fushimi sake**: Kintetsu from Kyoto to **Momoyama-goryomae** (~10 min), then 10 min on foot to the **Gekkeikan Okura Sake Museum** (09:30–16:30, last entry 16:00, ¥600 with 3 tastings, **cards only, no cash**). Walk the canal and the old sake breweries after.
+- **~15:45** Keihan from Chushojima to **Gion-Shijo** (~15 min).
+- **16:15** 🏮 **Gion at dusk**: Hanamikoji, Shirakawa canal, Yasaka Shrine. Sunset ~16:45.
+- **~18:00** Dinner in Gion or Pontocho, then back to the hotel (taxi ~10–15 min). Early-ish night: tomorrow is Nara with the bags.
 
 ### Day 7 · Fri Dec 11 — Nara → Osaka
 🗺️ **[Day 7 map](https://www.google.com/maps/dir/Hotel+Granvia+Kyoto/Kintetsu+Kyoto+Station/Kintetsu-Nara+Station/Nara+Park/Todai-ji/Kasuga+Taisha/Osaka+Namba+Station/Grand+Prince+Hotel+Osaka+Bay/Dotonbori)** — every stop in order.

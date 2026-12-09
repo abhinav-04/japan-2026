@@ -220,7 +220,7 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [🚕 Odawara → The Prince Hakone, with the bags](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving) · [🚕 The Prince Hakone → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Hakone+Open-Air+Museum&travelmode=driving) · [🚕 Gora → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
 
 - **07:15** Check out (leave by 07:30 at the latest). New Tram from Nakafuto to Cosmosquare, Chuo Line to Hommachi, Midosuji Line to Shin-Osaka (~45 min). Or two taxis (~30 min) if you're dragging after Saturday night. Leave time to cross to the Shinkansen gates with the suitcases.
-- **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. Suitcases go behind your last-row seats. Fuji shows on the **left (D/E side)** around Shin-Fuji, ~10:00. Sleep off last night.
+- **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. Suitcases go behind your last-row seats. The train starts at Shin-Osaka (platform 24), so board early. Fuji shows on the **left (D/E side)** around Shin-Fuji, roughly **10:15–10:25** (no stops between Nagoya and Odawara). Seat E is the window on that side; from your row, walk to the door windows on the same side. **Odawara is only a 1-minute stop:** have everyone and the bags at the door before 10:38. Sleep off last night.
 - **10:45** Buy the **Hakone Free Pass from Odawara** (2-day) at the station; tomorrow's bus, pirate ship and ropeway run on it.
 - **~10:50** 🚕 **Taxi from Odawara Station straight to The Prince Hakone, bags and all** (~50 min). Four people plus four big suitcases need a **jumbo taxi or two regular cars** from the station taxi rank (or book Hakone Tozan Taxi's 9-seat jumbo ahead, 0465-22-1311), roughly ¥11,000–13,000 per car. No luggage service, and no hauling suitcases onto the crowded Tozan train.
 - **~11:45** Leave the suitcases at **The Prince Hakone front desk** until the 15:00 check-in. **Call or email them first to confirm** (+81-460-83-1111, `spw-hakone@seibugroup.jp`): they refused to hold bags *after* checkout on Dec 14, so don't assume it for check-in day either. Then a taxi to the **Open-Air Museum** (~25 min; four of you fit in one car without the bags).
@@ -271,7 +271,7 @@ The Prince Hakone **won't hold bags after checkout or book taxis**, so the suitc
 The Kawaguchiko day (Dec 7) was cancelled: Fuji was hidden in cloud all day.
 1. **Hakone (Dec 13 evening and Dec 14 morning)** — Fuji from across Lake Ashi, from the pirate ship and the Owakudani ropeway. Now the main Fuji chance.
 2. **The Shinkansen (Dec 9)** — Tokyo → Kyoto, on the right (D/E side), ~40 min out. Quick glimpse if it's clear.
-3. **The Shinkansen (Dec 13)** — Shin-Osaka → Odawara, on the left (D/E side), around Shin-Fuji ~10:00.
+3. **The Shinkansen (Dec 13)** — Shin-Osaka → Odawara, on the left (D/E side), around Shin-Fuji ~10:15–10:25.
 
 December has the best Fuji visibility of the year. Clear mornings are peak.
 

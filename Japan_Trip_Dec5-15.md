@@ -77,7 +77,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 **How the tickets work: there are only four kinds.**
 - 🟦 **QR code** (T4, T7, T9: the Shinkansen bullet trains). **SmartEX** is just the website we booked them on, **not a card**. Each of us gets our own **QR code**: Vansh opens SmartEX → My Trips → Details and sends everyone theirs (screenshot it, and print a backup). At the Shinkansen gate, hold your QR code over the reader. The QR is the whole ticket, fare and seat, so **no Suica for the bullet train itself**.
 - 🟩 **Tap Suica, seat already reserved** (T10: the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
-- ⬜ **Tap Suica, no booking** (T5, T6, and every local train, subway and bus). Tap in, tap out.
+- ⬜ **Tap Suica, no booking** (T6, and every local train, subway and bus; T5 is Suica plus a ¥520 Limited Express seat ticket). Tap in, tap out.
 - 🟨 **A paper pass or ticket** (the **Hakone Free Pass**, bought at Odawara on Dec 13, for the Hakone buses, pirate ship and ropeway; T1: the **Skyliner ticket**, not booked yet).
 
 **Switching between a local train and the Shinkansen inside a station** (Tokyo Station on Dec 9 and Dec 15): the transfer gate wants **both at once**. Hold the QR on the reader **and** tap Suica; Suica pays for the local train.
@@ -88,7 +88,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 | ~~**T2**~~ | Mon Dec 7 | ~~Fuji Excursion 11~~ | Shinjuku → Shimoyoshida | 09:30 → 11:14 | ❌ Cancelled | — | — | — |
 | ~~**T3**~~ | Mon Dec 7 | ~~Fuji Excursion 48~~ | Kawaguchiko → Shinjuku | 17:41 → 19:48 | ❌ Cancelled | — | — | — |
 | **T4** | Wed Dec 9 | **Nozomi 251** | Tokyo → Kyoto | **10:00 → 12:15** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together) | ~¥160, only for Akihabara → Tokyo | All 4 in one oversized-baggage last row, both sides of the aisle |
-| **T5** | Fri Dec 11 | Kintetsu Express | Kintetsu Kyoto → Kintetsu-Nara | ~08:45 → ~09:30 | No booking needed | ⬜ Tap Suica | ~¥760 | — |
+| **T5** | Fri Dec 11 | **Kintetsu Limited Express** (特急) | Kintetsu Kyoto → Kintetsu-Nara | **09:25 → 09:59** | Seat ticket at the station machine, ¥520 each | ⬜ Tap Suica + 🟨 seat ticket | ~¥760 | Reserved. No-ticket backup: 09:27 Express (急行), arrives ~10:15 |
 | **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥400 subway and New Tram to the hotel | — |
 | **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ | 🟦 QR code | ~¥500, only for the New Tram + subway to Shin-Osaka | **Green Car 10**, 12C/12D + 13C/13D: two pairs on the Fuji side, one behind the other |
 | ~~**T8**~~ | Sun Dec 13 | ~~Hakone Tozan Line~~ | Odawara → Hakone | — | Not needed | 🚕 Taxi from Odawara with the bags instead (see Day 9) | — | — |
@@ -215,9 +215,9 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 🚆 **Day 7 transit:** [🚶 Hotel → Kintetsu Kyoto](https://www.google.com/maps/dir/?api=1&origin=Hotel+Granvia+Kyoto&destination=Kintetsu+Kyoto+Station&travelmode=walking) · [Kyoto → Nara (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu+Kyoto+Station&destination=Kintetsu-Nara+Station&travelmode=transit) · [🚶 Station → Todai-ji](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Todai-ji&travelmode=walking) · [🚶 Todai-ji → Kasuga Taisha](https://www.google.com/maps/dir/?api=1&origin=Todai-ji&destination=Kasuga+Taisha&travelmode=walking) · [🚶 Kasuga → Nara station](https://www.google.com/maps/dir/?api=1&origin=Kasuga+Taisha&destination=Kintetsu-Nara+Station&travelmode=walking) · [Nara → Osaka-Namba (Kintetsu)](https://www.google.com/maps/dir/?api=1&origin=Kintetsu-Nara+Station&destination=Osaka+Namba+Station&travelmode=transit) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Osaka+Namba+Station&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit) · [Hotel → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Dotonbori&travelmode=transit)
 
 - **Luggage:** bring it along. Coin lockers at Kintetsu-Nara station if you want to walk the park hands-free (large ones fill up early).
-- **~08:30** Check out of Granvia; walk to the Kintetsu platforms on the south side of the same station (~5 min).
-- **~08:45** 🚆 **T5** Kintetsu Kyoto → Kintetsu-Nara (~45 min).
-- **~09:45** **Nara** deer + Todai-ji + Kasuga Taisha. Lunch in Nara.
+- **~09:00** Check out of Granvia; walk to the Kintetsu platforms on the south side of the same station (~5 min). Buy the Limited Express seat tickets (特急券, ¥520 each) at the machines by the Kintetsu gates.
+- **09:25 → 09:59** 🚆 **T5** **Kintetsu Limited Express (特急) to Kintetsu-Nara**, direct, 34 min. Tap Suica for the fare plus the seat ticket. Missed it or no ticket? The **09:27 Express (急行)** to Kintetsu-Nara is direct too, Suica only, arriving ~10:15.
+- **~10:00** **Nara** deer + Todai-ji + Kasuga Taisha. Lunch in Nara.
 - **~14:00** 🚆 **T6** Kintetsu-Nara → Osaka-Namba (~40 min), then the Yotsubashi Line to Suminoekoen and the New Tram to Nakafuto, which connects to the hotel (~35 min total; a taxi from Namba is ~20 min if the bags are a pain). Check in at **Grand Prince Hotel Osaka Bay** from 15:00.
 - Night: **Dotonbori** + Ura-Namba (~30 min back in by New Tram and Yotsubashi Line). The hotel is out by the bay, so watch the last New Tram home (around midnight); after that it's a taxi from Namba.
 

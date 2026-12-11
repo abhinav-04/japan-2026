@@ -222,13 +222,24 @@ A long one: Harry Potter moved here from Tuesday to free that day for DisneySea.
 - Night: **Dotonbori** + Ura-Namba (~30 min back in by New Tram and Yotsubashi Line). The hotel is out by the bay, so watch the last New Tram home (around midnight); after that it's a taxi from Namba.
 
 ### Day 8 · Sat Dec 12 — Osaka (the big night)
-🗺️ **[Day 8 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Kuromon+Market/Osaka+Castle/Shinsekai+Osaka/Dotonbori/Misono+Building+Namba/Grand+Prince+Hotel+Osaka+Bay)** — every stop in order.
+🗺️ **[Day 8 map](https://www.google.com/maps/dir/Grand+Prince+Hotel+Osaka+Bay/Osaka+Castle/Kuromon+Market/Den+Den+Town/Tsutenkaku/Dotonbori/Hozenji+Yokocho/Misono+Building+Namba/Grand+Prince+Hotel+Osaka+Bay)** — every stop in order.
 
-🚆 **Day 8 transit:** [Hotel → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Kuromon+Market&travelmode=transit) · [Kuromon → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Osaka+Castle&travelmode=transit) · [Castle → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Shinsekai+Osaka&travelmode=transit) · [Shinsekai → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Shinsekai+Osaka&destination=Dotonbori&travelmode=transit) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Misono+Building+Namba&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit)
+🚆 **Day 8 transit:** [Hotel → Osaka Castle](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Osaka+Castle&travelmode=transit) · [Castle → Kuromon](https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle&destination=Kuromon+Market&travelmode=transit) · [🚶 Kuromon → Den Den Town → Shinsekai](https://www.google.com/maps/dir/?api=1&origin=Kuromon+Market&destination=Tsutenkaku&waypoints=Den+Den+Town&travelmode=walking) · [Shinsekai → Dotonbori](https://www.google.com/maps/dir/?api=1&origin=Tsutenkaku&destination=Dotonbori&travelmode=transit) · [🚶 Dotonbori → Hozenji Yokocho](https://www.google.com/maps/dir/?api=1&origin=Dotonbori&destination=Hozenji+Yokocho&travelmode=walking) · [🚶 → Misono Building](https://www.google.com/maps/dir/?api=1&origin=Hozenji+Yokocho&destination=Misono+Building+Namba&travelmode=walking) · [Namba → hotel](https://www.google.com/maps/dir/?api=1&origin=Namba+Station&destination=Grand+Prince+Hotel+Osaka+Bay&travelmode=transit)
 
-- Kuromon Market, Osaka Castle, Shinsekai kushikatsu.
-- **Saturday night, go all in:** Ura-Namba, Misonobiru, karaoke nomihodai, Kinryu Ramen.
-- Before bed: pack a day bag for Hakone. You carry all the luggage to the airport (Hakone → Narita), and the Dec 13 and Dec 14 steps below handle the big bags.
+Start 10:45 at the hotel, back by 22:00 (tomorrow's train means leaving at 07:15). No beef anywhere: skip the wagyu stalls and the "gyu" skewers.
+
+- **10:45 → 11:25** 🚆 Leave the hotel: **New Tram** Nakafuto → Cosmosquare (1 stop), then the **Chuo Line** to **Tanimachi 4-chome** (~25 min), then 10–15 min on foot through Otemon gate.
+- **11:30–13:00** 🏯 **[Osaka Castle](https://www.google.com/maps/search/?api=1&query=Osaka+Castle)**: the moats and stone walls, then the main tower: museum floors and the 8F lookout (open 09:00–17:00, last entry 16:30).
+- **13:00 → 13:20** 🚇 Tanimachi Line to Tanimachi 9-chome, Sennichimae Line to **Nippombashi** (~15 min), 3 min on foot.
+- **13:20–14:30** 🐟 **[Kuromon Market](https://www.google.com/maps/search/?api=1&query=Kuromon+Market)** lunch, stall to stall: tuna and salmon sashimi, grilled scallops and uni, crab legs, tamagoyaki, strawberry daifuku. Many stalls close by ~16:00.
+- **14:30 → 14:50** 🚶 Walk south through **[Den Den Town](https://www.google.com/maps/search/?api=1&query=Den+Den+Town+Osaka)** (electronics, used cameras, anime shops) to Shinsekai (~20 min). Or the Sakaisuji Line, Nippombashi → Ebisucho, 2 stops.
+- **14:50–16:15** 🗼 **[Shinsekai + Tsutenkaku](https://www.google.com/maps/search/?api=1&query=Tsutenkaku)**: retro streets, the tower's lookout (10:00–20:00), Jan-Jan Yokocho. **Kushikatsu** snack: pork, chicken, shrimp, lotus root, cheese. Skip the "gyu" (beef) skewers, and never double-dip in the shared sauce.
+- **16:15 → 16:35** 🚇 **Midosuji Line**, Dobutsuen-mae → Namba (2 stops), 5 min on foot to the canal.
+- **16:35–18:00** 🌃 **[Dotonbori](https://www.google.com/maps/search/?api=1&query=Dotonbori)** at dusk (sunset ~16:50): the Glico runner from Ebisu bridge, takoyaki from a stall, **[Hozenji Yokocho](https://www.google.com/maps/search/?api=1&query=Hozenji+Yokocho)** (lantern alley, the moss-covered Fudo statue), the **Shinsaibashi-suji** arcade for shopping.
+- **18:00–19:15** 🍳 **Dinner: okonomiyaki** in Dotonbori, e.g. **[Mizuno](https://www.google.com/maps/search/?api=1&query=Mizuno+okonomiyaki+Dotonbori)** or **[Chibo](https://www.google.com/maps/search/?api=1&query=Chibo+Dotonbori)**. Order pork, squid or shrimp, not beef. Expect a queue on a Saturday.
+- **19:15–21:00** 🍻 **Saturday night:** the **Ura-Namba** izakaya alleys, then the **[Misono Building](https://www.google.com/maps/search/?api=1&query=Misono+Building+Namba)** (tiny bars and karaoke on the upper floors): an hour of karaoke with nomihodai. Optional quick bowl at **Kinryu Ramen** (pork broth, open 24h) on the way out.
+- **21:10 → 21:50** 🚆 Back: **Yotsubashi Line**, Namba → Suminoekoen (~15 min), then the **New Tram** to Nakafuto (~10 min). Or a taxi from Namba (~20 min). **Hotel by 22:00.**
+- Before bed: tomorrow you leave at 07:15. Pack a day bag for Hakone. You carry all the luggage to the airport (Hakone → Narita), and the Dec 13 and Dec 14 steps below handle the big bags.
 - *Big-park option: swap today for Universal Studios + Super Nintendo World (book Express Pass + timed entry ahead).*
 
 ### Day 9 · Sun Dec 13 — Osaka → Hakone · art, then Lake Ashi

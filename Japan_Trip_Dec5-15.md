@@ -53,7 +53,7 @@ Relaxed yet adventurous. Pokémon, Harry Potter, a full day at DisneySea, go-kar
 
 Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
-**Day-of, no reservation:** Kyoto → Nara → Osaka (IC card). Hakone Free Pass **from Odawara**, 2-day, buy Dec 13 at the station (~¥6,000). It covers Dec 13–14 only.
+**Day-of, no reservation:** Kyoto → Nara → Osaka (IC card). Hakone (Dec 13–14): **no Free Pass**, pay as you go by Suica or card (about ¥5,500 each on Dec 13; Dec 14 is taxis).
 
 **Before you fly:**
 - **💳 Suica, one each.** It pays for trains, metros, buses, lockers and konbini all trip. The Narita Express seats cover the seat only, so each person's Suica pays the fare at the gate (~¥1,400 to Narita). Keep at least ¥1,500 on it for the last day.
@@ -62,7 +62,7 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
   - Tap in **and** out on every ride, each person with their own phone (one Suica can't pay for two).
   - **Don't use Suica for:**
     - **Shinkansen (Dec 9, 13, 15):** scan your **SmartEX QR ticket** (SmartEX → My Trips → Details; one per person, print a backup). It includes the fare. At transfer gates inside a station (e.g. Tokyo Station on Dec 9 and 15), scan the QR **and** tap Suica together: Suica pays the local train on the other side.
-    - **Hakone, Dec 13–14:** use the **Hakone Free Pass** on the Tozan train, buses, pirate ship and ropeway. Suica doesn't work on the pirate ship or ropeway.
+    - **Hakone, Dec 13–14:** no Free Pass. Tap Suica on the Tozan train and buses; buy ropeway (¥3,000 return) and pirate ship (¥1,700 one way) tickets at the window, by card or Suica.
     - **Skyliner, Dec 5:** the reserved seat needs a Skyliner ticket (e-ticket exchanged at Narita, or bought at the counter). Suica alone only gets you the slower Access Express.
     - **Taxis:** card or cash (many take Suica too, but don't count on it).
 - Email Yunohana (`yunohana@princehotels.co.jp`): hold our bags from ~09:00 on Dec 14, a **jumbo taxi from The Prince Hakone at 08:30 on Dec 14**, a **taxi at 07:45 on Dec 15** to Odawara Station, and dinner on Dec 14. (The Prince Hakone said no to holding bags after checkout, taxis and dinner.)
@@ -78,7 +78,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 - 🟦 **QR code** (T4, T7, T9: the Shinkansen bullet trains). **SmartEX** is just the website we booked them on, **not a card**. Each of us gets our own **QR code**: Vansh opens SmartEX → My Trips → Details and sends everyone theirs (screenshot it, and print a backup). At the Shinkansen gate, hold your QR code over the reader. The QR is the whole ticket, fare and seat, so **no Suica for the bullet train itself**.
 - 🟩 **Tap Suica, seat already reserved** (T10: the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
 - ⬜ **Tap Suica, no booking** (T6, and every local train, subway and bus; T5 is Suica plus a ¥520 Limited Express seat ticket). Tap in, tap out.
-- 🟨 **A paper pass or ticket** (the **Hakone Free Pass**, bought at Odawara on Dec 13, for the Hakone buses, pirate ship and ropeway; T1: the **Skyliner ticket**, not booked yet).
+- 🟨 **A paper ticket** (T1: the **Skyliner ticket**, not booked yet). Hakone has no pass: Suica, card or cash.
 
 **Switching between a local train and the Shinkansen inside a station** (Tokyo Station on Dec 9 and Dec 15): the transfer gate wants **both at once**. Hold the QR on the reader **and** tap Suica; Suica pays for the local train.
 
@@ -252,13 +252,12 @@ Start **11:45** at the hotel (an hour late, so lunch moves to ~14:10), back by 2
 
 - **07:15** Check out (leave by 07:30 at the latest). New Tram from Nakafuto to Cosmosquare, Chuo Line to Hommachi, Midosuji Line to Shin-Osaka (~45 min). Or two taxis (~30 min) if you're dragging after Saturday night. Leave time to cross to the Shinkansen gates with the suitcases.
 - **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. **Green Car 10, seats 12C/12D and 13C/13D** (upgraded): turn row 12 around to face row 13 and sit as four. Not baggage-area seats: suitcases go on the overhead racks or in the luggage space at the end of car 10. The train starts at Shin-Osaka (platform 24), so board early. Fuji shows on your side, the **left (D side)**, around Shin-Fuji, roughly **10:15–10:25** (no stops between Nagoya and Odawara); 12D and 13D are the windows. Breakfast: buy ekiben at Shin-Osaka before boarding; nothing is served on board. 🍪 Backup matcha stop: the **Entrée Marché** souvenir shops at Shin-Osaka carry **Malebranche Cha-no-ka** and **Tsujiri** matcha sweets (allow 10–15 min with breakfast). **Odawara is only a 1-minute stop:** have everyone and the bags at the door before 10:38.
-- **10:45** Buy the **Hakone Free Pass from Odawara** (2-day) at the station: today's ropeway, pirate ship and buses run on it, and tomorrow's.
-- **~10:50** 🚆 **Tozan train, Odawara → Hakone-Yumoto** (~15 min, Free Pass), bags and all. Keep the suitcases by the door.
-- **~11:15** 🚌 **Bus U01, Hakone-Yumoto → The Prince Hakone Lake Ashinoko**, direct (~49 min, then a 2-min walk). About **¥1,600 each** per Google Maps, likely not on the Free Pass: pay by Suica or cash. Check the next departure in Maps at Yumoto. Packed and no room for the bags? A taxi from Yumoto is ~30 min. About ¥6,400 for four, against ~¥22,000–26,000 for two taxis from Odawara.
+- **~10:50** 🚆 **Tozan train, Odawara → Hakone-Yumoto** (~15 min, tap Suica, ~¥360), bags and all. No Free Pass today: pay as you go, about ¥5,500 each for the day. Keep the suitcases by the door.
+- **~11:15** 🚌 **Bus U01, Hakone-Yumoto → The Prince Hakone Lake Ashinoko**, direct (~49 min, then a 2-min walk). About **¥1,600 each** per Google Maps: pay by Suica or cash. Check the next departure in Maps at Yumoto. Packed and no room for the bags? A taxi from Yumoto is ~30 min. About ¥6,400 for four, against ~¥22,000–26,000 for two taxis from Odawara.
 - **~12:05** Leave the suitcases at **The Prince Hakone front desk** until check-in. **Call from the train first** (+81-460-83-1111): they refused to hold bags *after* checkout on Dec 14, so don't assume it today either. *If they won't:* leave the bags at the **[Hakone Luggage Transport Service](https://www.hakonenavi.jp/hakone-luggage-transport-service/en/)** counter at Hakone-Yumoto instead (by 12:00, ~¥2,500 a bag, delivered to the hotel after 15:00) and take the bus without them.
 - **~12:15** 🚕 Taxi or bus to **Togendai** (~10 min): the ropeway station and the pirate ship port in one building.
-- **~12:35–14:00** 🚡 **Hakone Ropeway, Togendai → Owakudani and back**: steam vents, black eggs, Fuji if it's clear. Lunch up there. Ropeway 09:00–16:15 in December; the Owakudani → Sounzan half is a crowded replacement bus until Dec 24, so go up and back from Togendai.
-- **~14:30** ⛵ **Pirate ship, Togendai → Moto-Hakone** (~40 min via Hakone-machi), Fuji across the lake if it's clear. Last sailing from Togendai 16:15. Free Pass.
+- **~12:35–14:00** 🚡 **Hakone Ropeway, Togendai → Owakudani and back**: steam vents, black eggs, Fuji if it's clear. Lunch up there. Round-trip ticket ¥3,000 each at the window (card or Suica). Ropeway 09:00–16:15 in December; the Owakudani → Sounzan half is a crowded replacement bus until Dec 24, so go up and back from Togendai.
+- **~14:30** ⛵ **Pirate ship, Togendai → Moto-Hakone** (~40 min via Hakone-machi), Fuji across the lake if it's clear. Last sailing from Togendai 16:15. ¥1,700 each at the port, card or Suica.
 - **~15:10–15:45** ⛩️ **[Hakone Shrine](https://www.google.com/maps/search/?api=1&query=Hakone+Shrine)**, a short walk from Moto-Hakone port: the torii standing in the lake. 🧿 **Charms:** omamori at the shrine office (cash, ~¥500–1,000). **Eat an early dinner at Moto-Hakone** now (most places close ~18:00–19:00): the hotel does no dinner.
 - **~15:50** 🚕 Taxi or bus back to The Prince Hakone (~15 min). The Hakone-en boat doesn't sail today.
 - **~16:00** Check in **The Prince Hakone Lake Ashinoko** (booked on Stages); the bags are already at the desk. Change into the yukata; ask the desk for the onsen hours.

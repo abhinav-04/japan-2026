@@ -53,7 +53,7 @@ Relaxed yet adventurous. Pokémon, Harry Potter, a full day at DisneySea, go-kar
 
 Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
 
-**Day-of, no reservation:** Kyoto → Nara → Osaka (IC card). Hakone (Dec 13–14): **no Free Pass**, pay as you go by Suica or card (about ¥5,500 each on Dec 13; Dec 14 is taxis).
+**Day-of, no reservation:** Kyoto → Nara → Osaka (IC card). Hakone (Dec 13–14): **no Free Pass**, pay as you go by Suica or card (Dec 13 about ¥2,000 each for the Tozan train and bus; Dec 14 about ¥5,000 each for the ropeway, pirate ship and a taxi or bus).
 
 **Before you fly:**
 - **💳 Suica, one each.** It pays for trains, metros, buses, lockers and konbini all trip. The Narita Express seats cover the seat only, so each person's Suica pays the fare at the gate (~¥1,400 to Narita). Keep at least ¥1,500 on it for the last day.
@@ -65,7 +65,7 @@ Do **not** buy an Odawara → Tokyo ticket for Dec 14. That night is Yunohana.
     - **Hakone, Dec 13–14:** no Free Pass. Tap Suica on the Tozan train and buses; buy ropeway (¥3,000 return) and pirate ship (¥1,700 one way) tickets at the window, by card or Suica.
     - **Skyliner, Dec 5:** the reserved seat needs a Skyliner ticket (e-ticket exchanged at Narita, or bought at the counter). Suica alone only gets you the slower Access Express.
     - **Taxis:** card or cash (many take Suica too, but don't count on it).
-- Email Yunohana (`yunohana@princehotels.co.jp`): hold our bags from ~09:00 on Dec 14, a **jumbo taxi from The Prince Hakone at 08:30 on Dec 14**, a **taxi at 07:45 on Dec 15** to Odawara Station, and dinner on Dec 14. (The Prince Hakone said no to holding bags after checkout, taxis and dinner.)
+- Email Yunohana (`yunohana@princehotels.co.jp`): a **taxi at 07:45 on Dec 15** to Odawara Station, and dinner on Dec 14. On Dec 14 the bags ride the **15:30 hotel shuttle from The Prince Hakone**, so no morning taxi. (The Prince Hakone said no to holding bags after checkout, taxis and dinner.)
 - Ask The Prince Hakone (`spw-hakone@seibugroup.jp`, +81-460-83-1111) to **hold our suitcases from ~11:45 on Dec 13**, before the 15:00 check-in. We're not using the Hakone luggage service.
 
 ---
@@ -248,7 +248,7 @@ Start **11:45** at the hotel (an hour late, so lunch moves to ~14:10), back by 2
 
 🚆 **Day 9 transit:** [Hotel → Shin-Osaka](https://www.google.com/maps/dir/?api=1&origin=Grand+Prince+Hotel+Osaka+Bay&destination=Shin-Osaka+Station&travelmode=transit) · [Shin-Osaka → Odawara (Hikari 642)](https://www.google.com/maps/dir/?api=1&origin=Shin-Osaka+Station&destination=Odawara+Station&travelmode=transit) · [Odawara → Hakone-Yumoto (Tozan train)](https://www.google.com/maps/dir/?api=1&origin=Odawara+Station&destination=Hakone-Yumoto+Station&travelmode=transit) · [Hakone-Yumoto → The Prince Hakone (bus U01)](https://www.google.com/maps/dir/?api=1&origin=Hakone-Yumoto+Station&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=transit) · [🚕 The Prince Hakone → Togendai](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Togendai+Port&travelmode=driving) · [Togendai → Owakudani (ropeway)](https://www.google.com/maps/dir/?api=1&origin=Togendai+Port&destination=Owakudani&travelmode=transit) · [Togendai → Moto-Hakone (pirate ship)](https://www.google.com/maps/dir/?api=1&origin=Togendai+Port&destination=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&travelmode=transit) · [🚶 Moto-Hakone → Hakone Shrine](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=Hakone+Shrine&travelmode=walking) · [🚕 Moto-Hakone → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
 
-**The two Hakone days are swapped for the weather.** Today is the drier day and Monday looks very wet, so the lake loop (ropeway and pirate ship, the best Fuji chance) is today, and the Open-Air Museum, mostly indoors, moved to Monday.
+**Changed on the day:** the lake loop (ropeway, pirate ship and Hakone Shrine) moved to Monday morning, before the 15:30 shuttle to Yunohana, and the Open-Air Museum is dropped. The steps from ~12:15 below are the original plan.
 
 - **07:15** Check out (leave by 07:30 at the latest). New Tram from Nakafuto to Cosmosquare, Chuo Line to Hommachi, Midosuji Line to Shin-Osaka (~45 min). Or two taxis (~30 min) if you're dragging after Saturday night. Leave time to cross to the Shinkansen gates with the suitcases.
 - **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. **Green Car 10, seats 12C/12D and 13C/13D** (upgraded): turn row 12 around to face row 13 and sit as four. Not baggage-area seats: suitcases go on the overhead racks or in the luggage space at the end of car 10. The train starts at Shin-Osaka (platform 24), so board early. Fuji shows on your side, the **left (D side)**, around Shin-Fuji, roughly **10:15–10:25** (no stops between Nagoya and Odawara); 12D and 13D are the windows. Breakfast: buy ekiben at Shin-Osaka before boarding; nothing is served on board. 🍪 Backup matcha stop: the **Entrée Marché** souvenir shops at Shin-Osaka carry **Malebranche Cha-no-ka** and **Tsujiri** matcha sweets (allow 10–15 min with breakfast). **Odawara is only a 1-minute stop:** have everyone and the bags at the door before 10:38.
@@ -264,20 +264,22 @@ Start **11:45** at the hotel (an hour late, so lunch moves to ~14:10), back by 2
 - **~16:20** ♨️ **First soak** as the light goes over Lake Ashi (sunset ~16:34).
 - **~20:30** ♨️ **Night soak** under the stars, then an early night: the bath is at sunrise tomorrow.
 
-### Day 10 · Mon Dec 14 — Hakone · rain day: Open-Air Museum, then Yunohana
-🗺️ **[Day 10 map](https://www.google.com/maps/dir/The+Prince+Hakone+Lake+Ashinoko/Hakone+Yunohana+Prince+Hotel/Hakone+Open-Air+Museum/Gora+Station/Hakone+Yunohana+Prince+Hotel)** — every stop in order.
+### Day 10 · Mon Dec 14 — Hakone · ropeway, pirate ship and Hakone Shrine, then Yunohana
+🗺️ **[Day 10 map](https://www.google.com/maps/dir/The+Prince+Hakone+Lake+Ashinoko/Togendai+Port/Owakudani/Togendai+Port/Hakone+Sightseeing+Cruise+Moto-Hakone+Port/Hakone+Shrine/The+Prince+Hakone+Lake+Ashinoko/Hakone+Yunohana+Prince+Hotel)** — every stop in order.
 
-🚆 **Day 10 transit:** [🚕 The Prince Hakone → Yunohana](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Hakone+Yunohana+Prince+Hotel&travelmode=driving) · [🚕 Yunohana → Open-Air Museum](https://www.google.com/maps/dir/?api=1&origin=Hakone+Yunohana+Prince+Hotel&destination=Hakone+Open-Air+Museum&travelmode=driving) · [🚕 Gora → Yunohana](https://www.google.com/maps/dir/?api=1&origin=Gora+Station&destination=Hakone+Yunohana+Prince+Hotel&travelmode=driving)
+🚆 **Day 10 transit:** [🚶 The Prince Hakone → Togendai](https://www.google.com/maps/dir/?api=1&origin=The+Prince+Hakone+Lake+Ashinoko&destination=Togendai+Port&travelmode=walking) · [Togendai → Owakudani (ropeway)](https://www.google.com/maps/dir/?api=1&origin=Togendai+Port&destination=Owakudani&travelmode=transit) · [Togendai → Moto-Hakone (pirate ship)](https://www.google.com/maps/dir/?api=1&origin=Togendai+Port&destination=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&travelmode=transit) · [🚶 Moto-Hakone → Hakone Shrine](https://www.google.com/maps/dir/?api=1&origin=Hakone+Sightseeing+Cruise+Moto-Hakone+Port&destination=Hakone+Shrine&travelmode=walking) · [🚕 Hakone Shrine → The Prince Hakone](https://www.google.com/maps/dir/?api=1&origin=Hakone+Shrine&destination=The+Prince+Hakone+Lake+Ashinoko&travelmode=driving)
 
-Forecast: heavy rain. A mostly indoor day, then a long soak. The Prince Hakone **won't hold bags after checkout or book taxis**, so the suitcases go to Yunohana first.
+The lake loop moved to this morning. Check out at 11:00, do the loop on foot, ropeway and boat, and be back at The Prince Hakone for the **15:30 hotel shuttle to Yunohana** with the bags. No Free Pass: pay as you go by Suica, card or cash.
 
-- **06:30** ♨️ **Sunrise soak** at The Prince Hakone (sunrise ~06:45). If it's clear after all, **Fuji shows across Lake Ashi**. Pack before you go down.
-- **08:30** Check out of The Prince Hakone **with all the bags** and take a **taxi to Yunohana Prince Hotel** in Ashinoyu (~15–20 min). Four people plus four big suitcases need a **jumbo taxi or two cars, booked ahead**: ask Yunohana to arrange it, or book **Hakone Tozan Taxi**'s 9-seat jumbo ([hakone-ms.co.jp](https://www.hakone-ms.co.jp/eng/index.html), 0465-22-1311, Japanese only).
-- **~09:00** Leave the bags at the **Yunohana front desk** (check-in is 15:00; Prince hotels hold luggage for early arrivals, but confirm it).
-- **~09:30** 🚕 Taxi to the **Hakone Open-Air Museum** (~20 min, ask Yunohana to call one). The bus via Kowakudani is slower in the rain.
-- **~10:00–12:30** 🎨 **[Hakone Open-Air Museum](https://www.google.com/maps/search/?api=1&query=Hakone+Open-Air+Museum)**: the Picasso pavilion and the indoor galleries, the outdoor sculpture with an umbrella, the hot-spring footbath. Lunch in Gora.
-- **~13:30** 🚕 Taxi back from Gora to Yunohana (~20 min). Check in from 15:00 (ask to use the baths early); **before 18:00** if you want dinner (last order 18:00).
-- **~15:00** ♨️ **Long soak** at Yunohana: the main relaxing evening of the trip, and the open-air bath is lovely in the rain.
+- **06:30** ♨️ **Sunrise soak** at The Prince Hakone (sunrise ~06:45). If it's clear, **Fuji shows across Lake Ashi**. Pack before you go down.
+- **11:00** Check out of The Prince Hakone. **Ask the desk to keep the 4 suitcases until the 15:30 shuttle** (they said no by email, so ask in person and mention the shuttle).
+- **~11:05** 🚶 **Walk to Togendai** (35–40 min, flat along the lake). A taxi is ~10 min if it rains.
+- **~11:45–13:15** 🚡 **Hakone Ropeway, Togendai → Owakudani and back** (~25 min each way, change cabins at Ubako): steam vents, black eggs, Fuji if the clouds lift. Snack lunch at the top. ¥3,000 return each, card or Suica. The Owakudani → Sounzan half is a replacement bus until Dec 24, so come back the same way.
+- **~13:20** ⛵ **Pirate ship, Togendai → Moto-Hakone** (~40 min), ¥1,700 each. Sailings every 40–50 min: check the next one as soon as you're back from Owakudani. **If it leaves after ~14:00, take a taxi to the shrine instead.**
+- **~14:00–14:45** ⛩️ 🚶 **Walk to [Hakone Shrine](https://www.google.com/maps/search/?api=1&query=Hakone+Shrine)** (10–15 min, flat along the lake): the red torii standing in the water (the photo queue can be long), then the steps up through the cedars. 🧿 **Charms:** omamori at the shrine office (cash, ~¥500–1,000).
+- **~14:50** 🚕 Taxi or bus back to The Prince Hakone (~15 min). Be there by 15:15 to collect the bags.
+- **15:30** 🚐 **Hotel shuttle with the bags to Yunohana Prince Hotel**, then check in (dinner guests before 18:00).
+- **~16:15** ♨️ **Long soak** at Yunohana: the main relaxing evening of the trip.
 - **18:00** Last dinner of the trip.
 - **~20:00** ♨️ **Night soak** in the open-air bath, one of the highest in Hakone.
 
@@ -301,7 +303,7 @@ Forecast: heavy rain. A mostly indoor day, then a long soak. The Prince Hakone *
 ## 🗻 Mt. Fuji — where to still catch it
 
 The Kawaguchiko day (Dec 7) was cancelled: Fuji was hidden in cloud all day.
-1. **Hakone (Dec 13 afternoon and Dec 14 sunrise)** — Fuji from the Owakudani ropeway and the pirate ship on Dec 13, and across Lake Ashi from the hotel bath at sunrise on Dec 14. Now the main Fuji chance.
+1. **Hakone (Dec 14)** — across Lake Ashi from the hotel bath at sunrise, then from the Owakudani ropeway and the pirate ship in the late morning. Now the main Fuji chance.
 2. **The Shinkansen (Dec 9)** — Tokyo → Kyoto, on the right (D/E side), ~40 min out. Quick glimpse if it's clear.
 3. **The Shinkansen (Dec 13)** — Shin-Osaka → Odawara, on the left (D/E side), around Shin-Fuji ~10:15–10:25.
 

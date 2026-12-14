@@ -77,7 +77,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 **How the tickets work: there are only four kinds.**
 - 🟦 **QR code** (T4, T7, T9: the Shinkansen bullet trains). **SmartEX** is just the website we booked them on, **not a card**. Each of us gets our own **QR code**: Vansh opens SmartEX → My Trips → Details and sends everyone theirs (screenshot it, and print a backup). At the Shinkansen gate, hold your QR code over the reader. The QR is the whole ticket, fare and seat, so **no Suica for the bullet train itself**.
 - 🟩 **Tap Suica, seat already reserved** (T10: the Narita Express). We booked the **seats** on JR-EAST's website, but there's **nothing to scan**: tap your own Suica at the normal gates and Suica pays the **fare**. The seat is already yours in JR's system; if the conductor asks, Vansh shows the booking.
-- ⬜ **Tap Suica, no booking** (T6, and every local train, subway and bus; T5 is Suica plus a ¥520 Limited Express seat ticket). Tap in, tap out.
+- ⬜ **Tap Suica, no booking** (T6, T8, and every local train, subway and bus; T5 is Suica plus a ¥520 Limited Express seat ticket). Tap in, tap out.
 - 🟨 **A paper ticket** (T1: the **Skyliner ticket**, not booked yet). Hakone has no pass: Suica, card or cash.
 
 **Switching between a local train and the Shinkansen inside a station** (Tokyo Station on Dec 9 and Dec 15): the transfer gate wants **both at once**. Hold the QR on the reader **and** tap Suica; Suica pays for the local train.
@@ -91,7 +91,7 @@ Every train ride on the trip. The days below refer to these IDs. "~" times are a
 | **T5** | Fri Dec 11 | **Kintetsu Limited Express** (特急) | Kintetsu Kyoto → Kintetsu-Nara | **09:25 → 09:59** | Seat ticket at the station machine, ¥520 each | ⬜ Tap Suica + 🟨 seat ticket | ~¥760 | Reserved. No-ticket backup: 09:27 Express (急行), arrives ~10:15 |
 | **T6** | Fri Dec 11 | Kintetsu Rapid Express | Kintetsu-Nara → Osaka-Namba | ~14:00 → ~14:40 | No booking needed | ⬜ Tap Suica | ~¥680, + ~¥400 subway and New Tram to the hotel | — |
 | **T7** | Sun Dec 13 | **Hikari 642** | Shin-Osaka → Odawara | **08:19 → 10:38** | ✅ | 🟦 QR code | ~¥500, only for the New Tram + subway to Shin-Osaka | **Green Car 10**, 12C/12D + 13C/13D: two pairs on the Fuji side, one behind the other |
-| ~~**T8**~~ | Sun Dec 13 | ~~Hakone Tozan Line~~ | Odawara → Hakone | — | Not needed | 🚕 Taxi from Odawara with the bags instead (see Day 9) | — | — |
+| **T8** | Sun Dec 13 | Hakone Tozan Line | Odawara → Hakone-Yumoto | ~10:50 → ~11:05 | No booking needed | ⬜ Tap Suica | ~¥360, then ~¥1,600 for bus U01 to The Prince Hakone | — |
 | **T9** | Tue Dec 15 | **Kodama 800** | Odawara → Tokyo | **08:56 → 09:30** | ✅ | 🟦 QR code (at Tokyo Station: QR + Suica together, for the N'EX) | ¥0 | All 4 in one oversized-baggage last row |
 | **T10** | Tue Dec 15 | **Narita Express 15** | Tokyo → Narita Airport T2·3 | **10:03 → 10:54** | ✅ | 🟩 Tap Suica | **~¥1,400** | 4 together, next to the luggage racks |
 
@@ -252,7 +252,7 @@ Start **11:45** at the hotel (an hour late, so lunch moves to ~14:10), back by 2
 
 - **07:15** Check out (leave by 07:30 at the latest). New Tram from Nakafuto to Cosmosquare, Chuo Line to Hommachi, Midosuji Line to Shin-Osaka (~45 min). Or two taxis (~30 min) if you're dragging after Saturday night. Leave time to cross to the Shinkansen gates with the suitcases.
 - **08:19** 🚆 **T7** Hikari 642 Shin-Osaka → Odawara, arrives **10:38**. **Green Car 10, seats 12C/12D and 13C/13D** (upgraded): turn row 12 around to face row 13 and sit as four. Not baggage-area seats: suitcases go on the overhead racks or in the luggage space at the end of car 10. The train starts at Shin-Osaka (platform 24), so board early. Fuji shows on your side, the **left (D side)**, around Shin-Fuji, roughly **10:15–10:25** (no stops between Nagoya and Odawara); 12D and 13D are the windows. Breakfast: buy ekiben at Shin-Osaka before boarding; nothing is served on board. 🍪 Backup matcha stop: the **Entrée Marché** souvenir shops at Shin-Osaka carry **Malebranche Cha-no-ka** and **Tsujiri** matcha sweets (allow 10–15 min with breakfast). **Odawara is only a 1-minute stop:** have everyone and the bags at the door before 10:38.
-- **~10:50** 🚆 **Tozan train, Odawara → Hakone-Yumoto** (~15 min, tap Suica, ~¥360), bags and all. No Free Pass today: pay as you go, about ¥5,500 each for the day. Keep the suitcases by the door.
+- **~10:50** 🚆 **Tozan train, Odawara → Hakone-Yumoto** (~15 min, tap Suica, ~¥360), bags and all. No Free Pass: pay as you go, about ¥2,000 each with the bus. Keep the suitcases by the door.
 - **~11:15** 🚌 **Bus U01, Hakone-Yumoto → The Prince Hakone Lake Ashinoko**, direct (~49 min, then a 2-min walk). About **¥1,600 each** per Google Maps: pay by Suica or cash. Check the next departure in Maps at Yumoto. Packed and no room for the bags? A taxi from Yumoto is ~30 min. About ¥6,400 for four, against ~¥22,000–26,000 for two taxis from Odawara.
 - **~12:05** Leave the suitcases at **The Prince Hakone front desk** until check-in. **Call from the train first** (+81-460-83-1111): they refused to hold bags *after* checkout on Dec 14, so don't assume it today either. *If they won't:* leave the bags at the **[Hakone Luggage Transport Service](https://www.hakonenavi.jp/hakone-luggage-transport-service/en/)** counter at Hakone-Yumoto instead (by 12:00, ~¥2,500 a bag, delivered to the hotel after 15:00) and take the bus without them.
 - **~12:15** 🚕 Taxi or bus to **Togendai** (~10 min): the ropeway station and the pirate ship port in one building.
@@ -319,7 +319,7 @@ December has the best Fuji visibility of the year. Clear mornings are peak.
 - **Kyoto, Dec 9 to 11 · booked:** **Hotel Granvia Kyoto** — all four. Built into Kyoto Station (JR, Kintetsu and the subway all under one roof). Check-in from 15:00 Dec 9, check-out by 12:00 Dec 11. Arashiyama is ~15 min on the JR Sagano Line and Fushimi Inari ~5 min on the JR Nara Line.
 - **Osaka, Dec 11 to 13 · booked:** **Grand Prince Hotel Osaka Bay** — all four. In Nanko-Kita by Osaka Bay, connected to Nakafuto station on the New Tram. ~30–35 min to Namba / Dotonbori, ~45 min to Shin-Osaka. Check-in from 15:00 Dec 11, check-out by 12:00 Dec 13 (we leave ~07:15 for the 08:19 Hikari).
 - **Hakone night 1, Dec 13 to 14 · booked:** **The Prince Hakone Lake Ashinoko** — 1 Superior Twin Room for 4 (non-smoking). Lake Ashi shore. Bath tax ¥150 pp/night at the hotel.
-- **Hakone night 2, Dec 14 to 15 · booked:** **Yunohana Prince Hotel** (Hakone Yunohana Prince Hotel) — 1 Japanese-style room for 4 (non-smoking). In Ashinoyu, ~20 min by bus from Moto-Hakone; free pickup from the Ashi-no-yu bus stop (call 0460-83-5112). Dinner guests must check in before 18:00. Hotel shuttles to and from Odawara run at fixed times (14:00 up, 10:45 down) and don't fit this trip.
+- **Hakone night 2, Dec 14 to 15 · booked:** **Yunohana Prince Hotel** (Hakone Yunohana Prince Hotel) — 1 Japanese-style room for 4 (non-smoking). In Ashinoyu, ~20 min by bus from Moto-Hakone; free pickup from the Ashi-no-yu bus stop (call 0460-83-5112). Dinner guests must check in before 18:00. Hotel shuttles to and from Odawara run at fixed times (14:00 up, 10:45 down) and don't fit this trip. On Dec 14 we ride the **15:30 hotel shuttle from The Prince Hakone** with the bags.
 
 The trip ends in Hakone. No Tokyo hotel on Dec 14–15; fly out from Narita the morning of Dec 15. City accommodation tax and the Hakone bath/onsen tax are paid at the hotels, in cash.
 
@@ -339,7 +339,7 @@ Forecast as of **Nov 28**; models still disagree, so recheck around Dec 3. Japan
 | Thu Dec 10 | Kyoto | Cloudy, maybe afternoon rain · ~12–16°C / 6–10°C |
 | Fri Dec 11 | Nara → Osaka | Showers possible · ~12–15°C / 6–9°C |
 | Sat Dec 12 | Osaka | Mostly cloudy · ~12°C / 7°C |
-| Sun Dec 13 – Tue Dec 15 | Hakone | Beyond the forecast. Typical: ~8–10°C by day, around 0°C at night |
+| Sun Dec 13 – Tue Dec 15 | Hakone | Dec 13 the drier day (Fuji seen from the train, cloud on top); Dec 14 rain was forecast, but the ropeway and boats were running in the morning. ~8–10°C by day, around 0°C at night |
 
 ---
 
